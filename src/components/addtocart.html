@@ -1,0 +1,141 @@
+<!-- ============ ADD TO CART SUCCESS MODAL ============ -->
+
+<div id="cartSuccessModal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center overflow-y-auto bg-black/70 p-3 sm:p-5">
+
+    <!-- Modal Box -->
+    <div class="relative my-auto w-full max-w-[625px] bg-white px-5 py-8 shadow-xl sm:px-9 sm:py-10">
+
+        <!-- Close Button -->
+        <button type="button" data-action="close-success-modal" aria-label="Close modal"
+            class="absolute cursor-pointer right-4 top-4 flex h-10 w-10 items-center justify-center bg-[var(--ltn__secondary-color)] text-xl text-white transition hover:bg-[var(--ltn__primary-color-2)] sm:right-5 sm:top-5">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Product Information -->
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-[155px_1fr] sm:gap-9">
+
+            <!-- Product Image -->
+            <div
+                class="flex h-[180px] w-full items-center justify-center bg-[var(--white-7)] sm:h-[203px] sm:w-[155px]">
+
+                <img id="successProductImage" src="/src/assets/images/product1.png" alt="Added product"
+                    class="h-full w-full object-contain p-3">
+
+            </div>
+
+            <!-- Product Details -->
+            <div class="flex flex-col pt-1 sm:pt-0">
+
+                <!-- Product Name -->
+                <h2 id="successProductName"
+                    class="cursor-pointer pr-10 font-[var(--ltn__heading-font)] text-xl font-medium text-[var(--ltn__heading-color)] sm:text-2xl hover:text-[var(--ltn__secondary-color)]">
+                    Heart's Desire
+                </h2>
+
+                <!-- Success Message -->
+                <div class="mt-5 flex items-center gap-2">
+
+                    <!-- Green Check Icon -->
+                    <span
+                        class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-600 text-sm font-bold text-white">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+
+                    <p class="font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)] sm:text-lg">
+                        Successfully added to your Cart
+                    </p>
+
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="mt-7 flex flex-wrap items-center gap-3">
+
+                    <a href="/cart.html"
+                        class="flex h-10 items-center justify-center bg-[var(--ltn__secondary-color)] px-6 font-[var(--ltn__heading-font)] text-sm font-medium text-white transition hover:bg-[var(--ltn__primary-color-2)] sm:px-7 sm:text-base">
+                        View Cart
+                    </a>
+
+                    <a href="/checkout.html"
+                        class="flex h-10 items-center justify-center bg-[var(--ltn__primary-color)] px-6 font-[var(--ltn__heading-font)] text-sm font-medium text-white transition hover:bg-[var(--ltn__secondary-color)] sm:px-7 sm:text-base">
+                        Checkout
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Divider -->
+        <div class="my-8 border-t border-[var(--border-color-1)] sm:my-10"></div>
+
+
+        <!-- Discount Message -->
+        <div class="text-center">
+
+            <p
+                class="font-[var(--ltn__paragraph-font)] text-base leading-8 text-[var(--ltn__heading-color)] sm:text-lg sm:leading-9">
+                We want to give you 10% discount for your first order,
+                <br class="hidden sm:block">
+                Use (fiamal0) discount code at checkout
+            </p>
+
+        </div>
+
+
+        <!-- Payment Methods -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-2 sm:mt-9 sm:gap-3">
+
+            <div
+                class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-white text-[10px] font-extrabold italic text-blue-700">
+                VISA
+            </div>
+
+            <div class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-blue-900">
+                <span class="h-4 w-4 rounded-full bg-red-500"></span>
+                <span class="-ml-2 h-4 w-4 rounded-full bg-yellow-400/90"></span>
+            </div>
+
+            <div
+                class="flex h-7 w-11 items-center justify-center border border-blue-200 bg-white text-[10px] font-bold italic text-blue-700">
+                PayPal
+            </div>
+
+            <div
+                class="flex h-7 w-11 flex-col items-center justify-center bg-blue-800 text-[7px] font-bold leading-tight text-white">
+                AMERICAN
+                <span>EXPRESS</span>
+            </div>
+
+            <div
+                class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-blue-900 text-[8px] font-bold italic text-white">
+                VISA
+            </div>
+
+            <div
+                class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-purple-900 text-[8px] font-bold text-white">
+                LASER
+            </div>
+
+            <div class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-blue-900">
+                <span class="h-4 w-4 rounded-full bg-red-500"></span>
+                <span class="-ml-2 h-4 w-4 rounded-full bg-yellow-400/90"></span>
+            </div>
+
+            <div
+                class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-white text-[8px] font-bold text-blue-700">
+                DELTA
+            </div>
+
+            <div
+                class="flex h-7 w-11 items-center justify-center border border-gray-200 bg-fuchsia-900 text-[9px] font-bold text-white">
+                SOLO
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

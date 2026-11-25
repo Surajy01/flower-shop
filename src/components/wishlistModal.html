@@ -1,0 +1,94 @@
+<!-- Wishlist Success Modal -->
+<div id="wishlistSuccessModal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center overflow-y-auto bg-black/70 p-3 sm:p-5">
+
+    <!-- Modal Box -->
+    <div class="relative my-auto w-full max-w-[625px] bg-white px-5 py-8 shadow-xl sm:px-9 sm:py-10">
+
+        <!-- Close Button -->
+        <button type="button" data-action="close-wishlist-modal" aria-label="Close modal"
+            class="absolute cursor-pointer right-4 top-4 flex h-10 w-10 items-center justify-center bg-[var(--ltn__secondary-color)] text-xl text-white transition hover:bg-[var(--ltn__primary-color-2)] sm:right-5 sm:top-5">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Product Information -->
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-[155px_1fr] sm:gap-9">
+
+            <!-- Product Image -->
+            <div
+                class="flex h-[180px] w-full items-center justify-center bg-[var(--white-7)] sm:h-[203px] sm:w-[155px]">
+
+                <img id="wishlistProductImage" src="/src/assets/images/product1.png" alt="Wishlist product"
+                    class="h-full w-full object-contain p-3">
+
+            </div>
+
+            <!-- Product Details -->
+            <div class="flex flex-col pt-1 sm:pt-0">
+
+                <!-- Product Name -->
+                <h2 id="wishlistProductName"
+                    class="cursor-pointer pr-10 font-[var(--ltn__heading-font)] text-xl font-medium text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)] sm:text-2xl">
+                    Heart's Desire
+                </h2>
+
+                <!-- Success Message -->
+                <div class="mt-5 flex items-center gap-2">
+
+                    <!-- Wishlist Icon -->
+                    <span
+                        class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-600 text-xs text-white">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+
+                    <p class="font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)] sm:text-lg">
+                        Successfully added to your Wishlist
+                    </p>
+
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="mt-7 flex flex-wrap items-center gap-3">
+
+                    <a href="/wishlist.html"
+                        class="flex h-10 items-center justify-center bg-[var(--ltn__secondary-color)] px-6 font-[var(--ltn__heading-font)] text-sm font-medium text-white transition hover:bg-[var(--ltn__primary-color-2)] sm:px-7 sm:text-base">
+                        View Wishlist
+                    </a>
+
+                    <a href="/shop.html"
+                        class="flex h-10 items-center justify-center bg-[var(--ltn__primary-color)] px-6 font-[var(--ltn__heading-font)] text-sm font-medium text-white transition hover:bg-[var(--ltn__secondary-color)] sm:px-7 sm:text-base">
+                        Continue Shopping
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="my-8 border-t border-[var(--border-color-1)] sm:my-10"></div>
+
+        <!-- Wishlist Message -->
+        <div class="text-center">
+
+            <p
+                class="font-[var(--ltn__paragraph-font)] text-base leading-8 text-[var(--ltn__heading-color)] sm:text-lg sm:leading-9">
+                Your favorite flowers are saved in one place.
+                <br class="hidden sm:block">
+                Explore more beautiful flowers for your loved ones!
+            </p>
+
+        </div>
+
+        <!-- Wishlist Icon -->
+        <div class="mt-7 flex items-center justify-center sm:mt-9">
+            <div
+                class="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--section-bg-1)] text-[var(--ltn__secondary-color)]">
+                <i class="fa-solid fa-heart text-2xl"></i>
+            </div>
+        </div>
+
+    </div>
+
+</div>

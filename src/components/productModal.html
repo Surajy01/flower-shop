@@ -1,0 +1,180 @@
+<!-- Product Quick View Modal -->
+<div id="productModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-black/70 p-2 sm:p-4">
+
+    <!-- Modal Box -->
+    <div
+        class="relative my-auto grid w-full max-w-[1050px] grid-cols-1 gap-5 bg-white p-4 shadow-xl sm:p-6 lg:grid-cols-2 lg:gap-8 lg:p-7">
+
+        <!-- Close Button -->
+        <button type="button" data-action="close-modal" aria-label="Close modal"
+            class="absolute cursor-pointer right-3 top-3 z-10 flex h-9 w-9 items-center justify-center bg-[var(--ltn__secondary-color)] text-xl text-white transition hover:bg-[var(--ltn__primary-color-2)] sm:right-4 sm:top-4">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Left: Product Image -->
+        <div
+            class="flex min-h-[280px] items-center justify-center bg-[var(--white-7)] sm:min-h-[380px] lg:min-h-[560px]">
+
+            <img id="modalProductImage" src="" alt="Product image"
+                class="h-full max-h-[560px] w-full object-contain p-3 sm:p-4">
+
+        </div>
+
+        <!-- Right: Product Details -->
+        <div class="flex flex-col pt-1 lg:pt-0">
+
+            <!-- Product Name -->
+            <h2 id="modalProductName"
+                class="pr-10 font-[var(--ltn__heading-font)] text-xl font-medium leading-tight text-[var(--ltn__heading-color)] sm:text-2xl">
+                Pink Flower Tree Red
+            </h2>
+
+            <!-- Price and Rating -->
+            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+
+                <div class="flex items-center gap-3">
+
+                    <span id="modalProductPrice"
+                        class="font-[var(--ltn__body-font)] text-xl font-semibold text-[var(--ltn__secondary-color)] sm:text-2xl">
+                        $18.00
+                    </span>
+
+                    <span id="modalProductOldPrice"
+                        class="font-[var(--ltn__body-font)] text-sm text-[var(--ltn__secondary-color-2)] line-through sm:text-base">
+                        $21.00
+                    </span>
+
+                </div>
+
+                <div class="flex items-center gap-1 text-xs text-[var(--ratings)]">
+
+                    <span class="text-lg tracking-wide">☆☆☆☆☆</span>
+
+                    <span class="font-[var(--ltn__body-font)] text-[var(--ltn__body-color)]">
+                        (95 Reviews)
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Description -->
+            <p
+                class="mt-5 font-[var(--ltn__paragraph-font)] text-sm leading-7 text-[var(--ltn__body-color)] sm:mt-6 sm:text-[15px]">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Dignissimos repellendus repudiandae incidunt quidem pariatur
+                expedita, quo quis modi tempore non.
+            </p>
+
+            <!-- Color Selection -->
+            <div class="mt-5 sm:mt-6">
+
+                <h3
+                    class="mb-2 font-[var(--ltn__heading-font)] text-base font-semibold text-[var(--ltn__heading-color)]">
+                    Color
+                </h3>
+
+                <div class="flex flex-wrap items-center gap-3">
+                
+                    <button type="button" aria-label="Pink"
+                        class="h-8 w-8 cursor-pointer rounded-full border-2 border-[var(--ltn__secondary-color)] bg-[var(--ltn__secondary-color)] ring-2 ring-[var(--white-16)] transition hover:scale-110"></button>
+                
+                    <button type="button" aria-label="Green"
+                        class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--green-2)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+                
+                    <button type="button" aria-label="Purple"
+                        class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--blue-2)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+                
+                    <button type="button" aria-label="White"
+                        class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--white)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+                
+                    <button type="button" aria-label="Red"
+                        class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--red)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+                
+                    <button type="button" aria-label="Yellow"
+                        class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--yellow)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+                
+                </div>
+
+            </div>
+
+            <!-- Size Selection -->
+            <div class="mt-6">
+
+                <h3
+                    class="mb-2 font-[var(--ltn__heading-font)] text-base font-semibold text-[var(--ltn__heading-color)]">
+                    Size
+                </h3>
+
+                <div
+                    class="flex flex-wrap items-center gap-5 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] sm:gap-7">
+
+                    <button data-size="S"
+                        class="size-option cursor-pointer transition hover:text-[var(--ltn__secondary-color)]">S</button>
+                    <button data-size="M"
+                        class="size-option cursor-pointer transition hover:text-[var(--ltn__secondary-color)]">M</button>
+                    <button data-size="L"
+                        class="size-option cursor-pointer transition hover:text-[var(--ltn__secondary-color)]">L</button>
+                    <button data-size="XL"
+                        class="size-option cursor-pointer transition hover:text-[var(--ltn__secondary-color)]">XL</button>
+                    <button data-size="XXL"
+                        class="size-option cursor-pointer transition hover:text-[var(--ltn__secondary-color)]">XXL</button>
+
+                </div>
+
+            </div>
+
+            <!-- Quantity and Cart -->
+            <div class="mt-7 flex flex-wrap items-center gap-2.5 sm:mt-8 sm:gap-3">
+
+                <!-- Quantity -->
+                <div class="flex h-11 items-center border border-[var(--border-color-8)]">
+                
+                    <button type="button" data-action="decrease-quantity" aria-label="Decrease quantity"
+                        class="cursor-pointer px-3 text-base text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+                
+                    <span id="productQuantity" class="min-w-8 px-2 text-center text-base text-[var(--ltn__heading-color)]">
+                        02
+                    </span>
+                
+                    <button type="button" data-action="increase-quantity" aria-label="Increase quantity"
+                        class="cursor-pointer px-3 text-base text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                
+                </div>
+
+                <!-- Add to Cart -->
+                <button type="button" data-action="add-cart"
+                    class="h-12 cursor-pointer bg-[var(--ltn__secondary-color)] px-5 font-[var(--ltn__heading-font)] text-xs font-semibold text-white transition duration-200 hover:bg-[var(--ltn__primary-color-2)] sm:px-7">
+                    ADD TO CART
+                </button>
+
+<!-- Wishlist -->
+<button type="button" aria-label="Add to wishlist"
+    class="flex h-11 w-12 cursor-pointer items-center justify-center border border-[var(--border-color-8)] text-lg text-[var(--ltn__primary-color)] transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+    <i class="fa-regular fa-heart text-lg"></i>
+</button>
+            </div>
+
+            <!-- Social Share -->
+            <div class="mt-6 flex flex-wrap items-center gap-5 font-[var(--ltn__body-font)] text-sm sm:mt-7 sm:gap-6">
+
+                <span class="font-semibold text-[var(--ltn__heading-color)]">
+                    Share:
+                </span>
+
+                <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-instagram"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

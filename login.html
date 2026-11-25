@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+<!-- font-awesome -->
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+    
+    <!-- ====== Navbar ====== -->
+    <div id="navbar"></div>
+
+
+    <!-- ================= ACCOUNT ================= -->
+    <section class="bg-[var(--white-13)] py-8 sm:py-9">
+        <div class="container-custom text-center">
+    
+            <h1 class="font-[var(--ltn__heading-font)] text-2xl font-bold text-[var(--ltn__heading-color)] sm:text-[28px]">
+                Account
+            </h1>
+    
+            <div
+                class="mt-2 flex items-center justify-center gap-3 font-[var(--ltn__paragraph-font)] text-sm text-[var(--ltn__paragraph-color)]">
+                <a href="./index.html" class="transition-colors hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+    
+                <span class="text-base">›</span>
+    
+                <span>Register</span>
+            </div>
+    
+        </div>
+    </section>
+    
+    
+    <!-- ================= LOGIN SECTION ================= -->
+    <section class="bg-white pb-16 pt-20 sm:pb-20 sm:pt-24">
+    
+        <div class="container-custom px-5 sm:px-8">
+    
+            <!-- Section Heading -->
+            <div class="mb-14 text-center sm:mb-16">
+    
+                <h2
+                    class="font-[var(--ltn__heading-font)] text-3xl font-medium leading-tight text-[var(--ltn__heading-color)] sm:text-[34px]">
+                    Sign In
+                    <br />
+                    To Your Account
+                </h2>
+    
+                <p
+                    class="mt-5 font-[var(--ltn__paragraph-font)] text-sm leading-7 text-[var(--ltn__paragraph-color)] sm:text-base">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    <br class="hidden sm:block" />
+                    Sit aliquid, Non distinctio vel iste.
+                </p>
+    
+            </div>
+    
+    
+            <!-- Login and Create Account -->
+            <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
+    
+                <!-- Login Form -->
+                <div>
+    
+                    <form id="loginForm" class="space-y-7">
+    
+                        <!-- Email -->
+                        <div>
+                            <input type="email" name="email" placeholder="Email*" required
+                                class="h-[47px] w-full border border-transparent bg-[var(--white-7)] px-5 font-[var(--ltn__paragraph-font)] text-sm text-[var(--ltn__paragraph-color)] outline-none transition-all placeholder:text-[var(--ltn__color-1)] focus:border-[var(--ltn__secondary-color)]" />
+                        </div>
+    
+                        <!-- Password -->
+                        <div>
+                            <input type="password" name="password" placeholder="Password*" required
+                                class="h-[47px] w-full border border-transparent bg-[var(--white-7)] px-5 font-[var(--ltn__paragraph-font)] text-sm tracking-[3px] text-[var(--ltn__paragraph-color)] outline-none transition-all placeholder:tracking-[2px] placeholder:text-[var(--ltn__color-1)] focus:border-[var(--ltn__secondary-color)]" />
+                        </div>
+    
+                        <!-- Sign In Button -->
+                        <a href="./register.html"
+                            class="inline-flex min-w-[136px] items-center justify-center bg-[var(--ltn__secondary-color)] px-8 py-3.5 font-[var(--ltn__heading-font)] text-sm font-semibold uppercase text-white transition-colors duration-300 hover:bg-[var(--ltn__primary-color-2)]">
+                            Sign In
+                        </a>
+    
+                    </form>
+    
+                    <!-- Forgot Password -->
+                    <a href="#forgot-password"
+                        class="mt-6 inline-block font-[var(--ltn__body-font)] text-xs uppercase text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+                        Forgotten Your Password?
+                    </a>
+    
+                </div>
+    
+    
+                <!-- Create Account -->
+                <div class="text-center">
+    
+                    <h3
+                        class="font-[var(--ltn__heading-font)] text-lg font-medium uppercase text-[var(--ltn__heading-color)]">
+                        Don't Have An Account?
+                    </h3>
+    
+                    <p
+                        class="mx-auto mt-4 max-w-[460px] font-[var(--ltn__paragraph-font)] text-sm leading-7 text-[var(--ltn__paragraph-color)] sm:text-base">
+                        Add items to your wishlist get personalised recommendations
+                        check out more quickly track your orders register
+                    </p>
+    
+                    <a href="./register.html"
+                        class="mt-7 inline-flex min-w-[219px] items-center justify-center bg-[var(--ltn__secondary-color)] px-8 py-3.5 font-[var(--ltn__heading-font)] text-sm font-semibold uppercase text-white transition-colors duration-300 hover:bg-[var(--ltn__primary-color-2)]">
+                        Create Account
+                    </a>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+    
+    <div id="brand"></div>
+    
+    <div id="footer"></div>
+    
+    <!-- ====== Back To Top Button ====== -->
+    <div id="backToTop"></div>
+
+    <!-- Shop JavaScript -->
+    <script type="module" src="/src/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,650 @@
+<!-- ================= DESKTOP MAIN NAVBAR ================= -->
+ 
+<header class="w-full bg-[var(--white)]">
+
+    <div class="container-custom hidden h-[153px] items-center justify-between gap-6 min-[992px]:flex">
+
+        <!-- Logo -->
+        <a href="/index.html" class="shrink-0">
+            <img src="./src/assets/images/logo.png" alt="Logo" class="h-[30px] w-auto">
+        </a>
+
+        <!-- Phone -->
+        <div class="flex shrink-0 items-center gap-4">
+            <svg class="h-6 w-6 text-[var(--ltn__primary-color)]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 5a2 2 0 012-2h3l2 5-3 2a16 16 0 007 7l2-3 5 2v3a2 2 0 01-2 2A18 18 0 013 5z" />
+            </svg>
+
+            <div class="space-y-1 font-[var(--ltn__body-font)]">
+                <p class="text-sm uppercase leading-tight text-[var(--ltn__body-color)]">Phone</p>
+                <p class="text-sm leading-tight text-[var(--ltn__heading-color)]">+0123-456-789</p>
+            </div>
+        </div>
+
+        <!-- Search -->
+        <div
+            class="mx-4 flex h-[57px] min-w-0 max-w-[625px] flex-1 items-center rounded-full border border-[var(--line)] px-6">
+
+            <input type="text" placeholder="Search here..."
+                class="w-full bg-transparent font-[var(--ltn__body-font)] text-base text-[var(--ltn__heading-color)] outline-none placeholder:text-[var(--ltn__body-color)]">
+
+            <svg class="h-6 w-6 shrink-0 text-[var(--ltn__primary-color)]" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8" stroke-width="1.5" />
+                <path d="m17 17 4 4" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+                        <!-- <i class="fa-light fa-magnifying-glass"></i> -->
+
+        </div>
+
+        <!-- Cart -->
+        <button type="button" data-cart-toggle class="flex cursor-pointer shrink-0 items-center gap-3 text-left">
+        
+            <div class="relative">
+                <i class="fa-solid fa-bag-shopping text-2xl text-[var(--ltn__primary-color)]"></i>
+        
+                <span
+                    class="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[var(--ltn__secondary-color)] font-[var(--ltn__body-font)] text-[11px] text-white">
+                    2
+                </span>
+            </div>
+        
+            <div class="space-y-1 font-[var(--ltn__body-font)]">
+                <p class="text-sm uppercase leading-tight text-[var(--ltn__body-color)]">
+                    Your Cart
+                </p>
+        
+                <p class="text-sm leading-tight text-[var(--ltn__secondary-color)]">
+                    $89.25
+                </p>
+            </div>
+        
+        </button>
+
+
+    </div>
+
+    <!-- ================= MOBILE HEADER ================= -->
+    <div class="container-custom flex h-[110px] flex-col justify-center gap-3 
+                min-[768px]:h-[80px] min-[768px]:flex-row
+                min-[768px]:items-center min-[768px]:justify-between
+                min-[992px]:hidden">
+
+        <!-- Logo -->
+        <div class="flex justify-center min-[768px]:justify-start">
+            <a href="/index.html">
+                <img src="./src/assets/images/logo.png" alt="Logo" class="h-[28px] w-auto">
+            </a>
+        </div>
+
+        <!-- Cart + Hamburger -->
+        <div class="flex items-center justify-center min-[768px]:justify-end">
+
+            <!-- Cart -->
+            <a href="cart.html" class="flex items-center gap-6 pt-2 min-[768px]:pt-0">
+
+                <div class="relative">
+                    <svg class="h-6 w-6 text-[var(--ltn__primary-color)]" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                            d="M5 8h14l1 13H4L5 8z" />
+                        <path stroke-width="1.5" stroke-linecap="round" d="M9 9V6a3 3 0 016 0v3" />
+                    </svg>
+
+                    <span
+                        class="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[var(--ltn__secondary-color)] font-[var(--ltn__body-font)] text-[11px] text-white">
+                        2
+                    </span>
+                </div>
+
+                <div class="space-y-0.5 pr-4 font-[var(--ltn__body-font)]">
+                    <p class="text-xs uppercase leading-tight text-[var(--ltn__body-color)]">Your Cart</p>
+                    <p class="text-xs leading-tight text-[var(--ltn__secondary-color)]">$89.25</p>
+                </div>
+
+            </a>
+
+            <!-- Hamburger -->
+            <button id="menu-open" type="button" aria-label="Open navigation menu" aria-controls="mobile-sidebar"
+                aria-expanded="false" class="flex cursor-pointer flex-col gap-[4px]">
+
+                <span class="h-[2px] w-6 bg-[var(--ltn__heading-color)]"></span>
+                <span class="h-[2px] w-6 bg-[var(--ltn__heading-color)]"></span>
+                <span class="h-[2px] w-6 bg-[var(--ltn__heading-color)]"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- Spacer -->
+<div id="desktopNavSpacer" class="hidden h-[86px]"></div>
+
+
+<!-- ================= DESKTOP SUB NAVBAR ================= -->
+<nav id="desktopSubNavbar"
+    class="relative z-50 hidden w-full border-t border-[var(--border-color-1)] bg-[var(--white)] font-[var(--ltn__body-font)] transition-transform duration-300 min-[992px]:block">
+
+    <div id="desktopNavContainer" class="container-custom flex h-[86px] items-center justify-center gap-8">
+
+        <!-- Sticky Logo -->
+        <a id="stickyLogo" href="/index.html" class="hidden shrink-0">
+            <img src="./src/assets/images/logo.png" alt="Logo" class="h-[28px] w-auto">
+        </a>
+
+        <ul id="desktopNavLinks"
+            class="flex items-center gap-8 whitespace-nowrap text-base font-normal uppercase text-[var(--ltn__body-color)] xl:gap-12">
+
+            <!-- Home -->
+            <li class="group relative">
+                <a href="/index.html"
+                    class="font-[var(--ltn__body-font)] text-base font-normal text-[var(--ltn__body-color)] transition-colors duration-200 hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+            
+                <ul
+                    class="invisible absolute left-1/2 top-full z-50 mt-7 w-48 -translate-x-1/2 translate-y-2 border border-t-2 border-[var(--border-color-8)] border-t-[var(--ltn__secondary-color)] bg-[var(--white)] py-2 opacity-0 shadow-[0_8px_25px_rgba(0,0,0,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+            
+                    <li>
+                        <a href="/index.html"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Home Style - 01
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="index-2.html"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Home Style - 02
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="index-3.html"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Home Style - 03
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="index-4.html"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Home Style - 04
+                        </a>
+                    </li>
+            
+                </ul>
+            </li>
+
+            <!-- Pages -->
+            <li class="group static">
+                <a href="#" class="transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Pages
+                </a>
+
+                <!-- Mega Menu -->
+                <div
+                    class="invisible absolute left-1/2 top-full z-50 mt-0 w-[850px] max-w-[90vw] -translate-x-1/2 translate-y-2 border border-t-2 border-[var(--border-color-8)] border-t-[var(--ltn__secondary-color)] bg-[var(--white)] p-5 opacity-0 shadow-[0_8px_25px_rgba(0,0,0,0.12)] transition-all duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+
+                    <div class="grid grid-cols-4 gap-x-4">
+
+                        <!-- Inner Pages 1 -->
+                        <div>
+                            <h3
+                                class="border-b border-dashed border-[var(--line)] bg-[var(--white-7)] px-3 py-2.5 text-sm font-medium text-[var(--ltn__heading-color)]">
+                                Inner Pages
+                            </h3>
+
+                            <ul class="mt-2 space-y-0">
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">About
+                                        Us</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Portfolio</a>
+                                </li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Portfolio
+                                        - 02</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Portfolio
+                                        Details</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">FAQ</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Inner Pages 2 -->
+                        <div>
+                            <h3
+                                class="border-b border-dashed border-[var(--line)] bg-[var(--white-7)] px-3 py-2.5 text-sm font-medium text-[var(--ltn__heading-color)]">
+                                Inner Pages
+                            </h3>
+
+                            <ul class="mt-2 space-y-0">
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Google
+                                        Map Locations</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">404</a>
+                                </li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Contact</a>
+                                </li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Coming
+                                        Soon</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Shop Pages -->
+                        <div>
+                            <h3
+                                class="border-b border-dashed border-[var(--line)] bg-[var(--white-7)] px-3 py-2.5 text-sm font-medium text-[var(--ltn__heading-color)]">
+                                Shop Pages
+                            </h3>
+
+                            <ul class="mt-2 space-y-0">
+                                <li><a href="/pages/shop.html"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Shop</a>
+                                </li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Shop
+                                        Grid</a></li>
+                                <li><a href="/pages/shop.html"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Shop
+                                        Left Sidebar</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Shop
+                                        Right Sidebar</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">Shop
+                                        Details</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Blog Pages -->
+                        <div>
+                            <h3
+                                class="border-b border-dashed border-[var(--line)] bg-[var(--white-7)] px-3 py-2.5 text-sm font-medium text-[var(--ltn__heading-color)]">
+                                Blog Pages
+                            </h3>
+
+                            <ul class="mt-2 space-y-0">
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">News</a>
+                                </li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">News
+                                        Grid</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">News
+                                        Left Sidebar</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">News
+                                        Right Sidebar</a></li>
+                                <li><a href="#"
+                                        class="block px-3 py-2 text-[13px] text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">News
+                                        Details</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </li>
+
+            <!-- Shop -->
+            <li class="group relative">
+                <a href="/shop.html"
+                    class="font-[var(--ltn__body-font)] text-base font-normal text-[var(--ltn__body-color)] transition-colors duration-200 hover:text-[var(--ltn__secondary-color)]">
+                    Shop
+                </a>
+            
+                <ul
+                    class="invisible absolute left-1/2 top-full z-50 mt-7 w-58 -translate-x-1/2 translate-y-2 border border-t-2 border-[var(--border-color-8)] border-t-[var(--ltn__secondary-color)] bg-[var(--white)] py-2 opacity-0 shadow-[0_8px_25px_rgba(0,0,0,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+            
+                    <li>
+                        <a href="/shop.html"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Shop
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Shop Grid
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Shop Left Sidebar
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Shop Right Sidebar
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Shop Details
+                        </a>
+                    </li>
+            
+                    <!-- Other Pages Dropdown -->
+                    <li class="group/other relative">
+                        <a href="#"
+                            class="flex items-center justify-between px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Other Pages
+                            <span>›</span>
+                        </a>
+            
+                        <!-- Nested Dropdown -->
+                        <ul
+                            class="invisible absolute left-full top-0 z-50 w-58 translate-y-2 border border-t-2 border-[var(--border-color-8)] border-t-[var(--ltn__secondary-color)] bg-[var(--white)] py-2 opacity-0 shadow-[0_8px_25px_rgba(0,0,0,0.12)] transition-all duration-200 group-hover/other:visible group-hover/other:translate-y-0 group-hover/other:opacity-100">
+            
+                            <li>
+                                <a href="/cart.html"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    Cart
+                                </a>
+                            </li>
+            
+                            <li>
+                                <a href="/wishlist.html"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    Wishlist
+                                </a>
+                            </li>
+            
+                            <li>
+                                <a href="/checkout.html"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    Checkout
+                                </a>
+                            </li>
+            
+                            <li>
+                                <a href="#"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    Orders Tracking
+                                </a>
+                            </li>
+            
+                            <li>
+                                <a href="/account.html"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    My Account
+                                </a>
+                            </li>
+            
+                            <li>
+                                <a href="/login.html"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    Sign In
+                                </a>
+                            </li>
+            
+                            <li>
+                                <a href="/register.html"
+                                    class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                                    Register
+                                </a>
+                            </li>
+            
+                        </ul>
+                    </li>
+            
+                </ul>
+            </li>
+
+            <!-- Portfolio -->
+            <li class="group relative">
+                <a href="#"
+                    class="font-[var(--ltn__body-font)] text-base font-normal text-[var(--ltn__body-color)] transition-colors duration-200 hover:text-[var(--ltn__secondary-color)]">
+                    Portfolio
+                </a>
+            
+                <ul
+                    class="invisible absolute left-1/2 top-full z-50 mt-7 w-48 -translate-x-1/2 translate-y-2 border border-t-2 border-[var(--border-color-8)] border-t-[var(--ltn__secondary-color)] bg-[var(--white)] py-2 opacity-0 shadow-[0_8px_25px_rgba(0,0,0,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Portfolio
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Portfolio - 02
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            Portfolio Details
+                        </a>
+                    </li>
+            
+                </ul>
+            </li>
+
+            <!-- News -->
+            <li class="group relative">
+                <a href="#"
+                    class="font-[var(--ltn__body-font)] text-base font-normal text-[var(--ltn__body-color)] transition-colors duration-200 hover:text-[var(--ltn__secondary-color)]">
+                    News
+                </a>
+            
+                <ul
+                    class="invisible absolute left-1/2 top-full z-50 mt-7 w-max -translate-x-1/2 translate-y-2 border border-t-2 border-[var(--border-color-8)] border-t-[var(--ltn__secondary-color)] bg-[var(--white)] py-2 opacity-0 shadow-[0_8px_25px_rgba(0,0,0,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            News
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            News Grid
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            News Left Sidebar
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            News Right Sidebar
+                        </a>
+                    </li>
+            
+                    <li>
+                        <a href="#"
+                            class="block px-5 py-3 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__body-color)] transition-colors duration-200 hover:bg-[var(--white-7)] hover:text-[var(--ltn__secondary-color)]">
+                            News Details
+                        </a>
+                    </li>
+            
+                </ul>
+            </li>
+
+            <!-- Contact -->
+            <li>
+                <a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Contact</a>
+            </li>
+
+        </ul>
+    </div>
+</nav>
+
+
+<!-- ================= MOBILE SIDEBAR OVERLAY ================= -->
+<div id="sidebar-overlay"
+    class="pointer-events-none invisible fixed inset-0 z-[200] bg-black/50 opacity-0 transition-all duration-300 min-[992px]:hidden">
+</div>
+
+
+<!-- ================= MOBILE SIDEBAR ================= -->
+<aside id="mobile-sidebar"
+    class="fixed left-0 top-0 z-[201] h-screen w-[300px] max-w-[85%] -translate-x-full overflow-y-auto bg-[var(--white)] shadow-xl transition-transform duration-300 ease-in-out min-[992px]:hidden">
+
+    <!-- Sidebar Header -->
+    <div class="flex h-[80px] items-center justify-between border-b border-[var(--border-color-1)] px-6">
+
+        <a href="#">
+            <img src="./src/assets/images/logo.png" alt="Logo" class="h-[28px] w-auto">
+        </a>
+
+        <button id="menu-close" type="button" aria-label="Close navigation menu"
+            class="cursor-pointer text-3xl text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+            &times;
+        </button>
+
+    </div>
+
+    <div class="space-y-6 p-6">
+
+        <!-- Phone -->
+        <div class="flex items-center gap-4 font-[var(--ltn__body-font)]">
+            <svg class="h-6 w-6 shrink-0 text-[var(--ltn__primary-color)]" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 5a2 2 0 012-2h3l2 5-3 2a16 16 0 007 7l2-3 5 2v3a2 2 0 01-2-2A18 18 0 013 5z" />
+            </svg>
+
+            <div>
+                <p class="text-sm uppercase text-[var(--ltn__body-color)]">Phone</p>
+                <p class="text-sm text-[var(--ltn__heading-color)]">+0123-456-789</p>
+            </div>
+        </div>
+
+        <!-- Search -->
+        <div class="flex h-12 items-center rounded-full border border-[var(--line)] px-4">
+            <input type="text" placeholder="Search here..."
+                class="w-full min-w-0 bg-transparent font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)] outline-none placeholder:text-[var(--ltn__body-color)]">
+
+            <svg class="h-5 w-5 shrink-0 text-[var(--ltn__primary-color)]" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8" stroke-width="1.5" />
+                <path d="m17 17 4 4" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <ul class="space-y-1 font-[var(--ltn__body-font)] text-sm font-medium uppercase text-[var(--ltn__body-color)]">
+
+            <!-- Home Dropdown -->
+            <li class="border-b border-[var(--line)]">
+                <details>
+                    <summary
+                        class="flex cursor-pointer list-none items-center justify-between py-4 transition-colors hover:text-[var(--ltn__secondary-color)]">
+                        Home
+                        <span class="text-lg">+</span>
+                    </summary>
+
+                    <ul class="space-y-3 pb-4 pl-4 text-xs font-normal">
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Home Style
+                                1</a></li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Home Style
+                                2</a></li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Home Style
+                                3</a></li>
+                    </ul>
+                </details>
+            </li>
+
+            <!-- Pages Dropdown -->
+            <li class="border-b border-[var(--line)]">
+                <details>
+                    <summary
+                        class="flex cursor-pointer list-none items-center justify-between py-4 transition-colors hover:text-[var(--ltn__secondary-color)]">
+                        Pages
+                        <span class="text-lg">+</span>
+                    </summary>
+
+                    <ul class="space-y-3 pb-4 pl-4 text-xs font-normal">
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">About Us</a>
+                        </li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Contact
+                                Us</a></li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">FAQ</a></li>
+                    </ul>
+                </details>
+            </li>
+
+            <!-- Shop Dropdown -->
+            <li class="border-b border-[var(--line)]">
+                <details>
+                    <summary
+                        class="flex cursor-pointer list-none items-center justify-between py-4 transition-colors hover:text-[var(--ltn__secondary-color)]">
+                        Shop
+                        <span class="text-lg">+</span>
+                    </summary>
+
+                    <ul class="space-y-3 pb-4 pl-4 text-xs font-normal">
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Shop Grid</a>
+                        </li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Shop
+                                Details</a></li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Shopping
+                                Cart</a></li>
+                    </ul>
+                </details>
+            </li>
+
+            <!-- Portfolio -->
+            <li class="border-b border-[var(--line)]">
+                <a href="#" class="block py-4 transition-colors hover:text-[var(--ltn__secondary-color)]">Portfolio</a>
+            </li>
+
+            <!-- News Dropdown -->
+            <li class="border-b border-[var(--line)]">
+                <details>
+                    <summary
+                        class="flex cursor-pointer list-none items-center justify-between py-4 transition-colors hover:text-[var(--ltn__secondary-color)]">
+                        News
+                        <span class="text-lg">+</span>
+                    </summary>
+
+                    <ul class="space-y-3 pb-4 pl-4 text-xs font-normal">
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Blog Grid</a>
+                        </li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Blog
+                                Details</a></li>
+                        <li><a href="#" class="transition-colors hover:text-[var(--ltn__secondary-color)]">Latest
+                                News</a></li>
+                    </ul>
+                </details>
+            </li>
+
+            <!-- Contact -->
+            <li class="border-b border-[var(--line)]">
+                <a href="#" class="block py-4 transition-colors hover:text-[var(--ltn__secondary-color)]">Contact</a>
+            </li>
+
+        </ul>
+    </div>
+</aside>

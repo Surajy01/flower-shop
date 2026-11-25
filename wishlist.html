@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist Page</title>
+    <!-- font-awesome -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-white">
+
+    <!-- ====== Navbar ====== -->
+    <div id="navbar"></div>
+
+    <!-- ====== PAGE TITLE ====== -->
+    <section class="bg-[var(--white-13)] py-12 sm:py-16">
+        <div class="container-custom text-center">
+    
+            <h1 class="font-[var(--ltn__heading-font)] text-3xl font-semibold text-[var(--ltn__heading-color)] sm:text-4xl">
+                Wishlist
+            </h1>
+    
+            <div
+                class="mt-[5px] flex items-center justify-center gap-2 font-[var(--ltn__body-font)] text-[14px] font-medium text-[var(--ltn__paragraph-color)]">
+    
+                <a href="/"
+                    class="relative inline-block transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+    
+                <span class="text-[var(--ltn__paragraph-color)]">&gt;</span>
+    
+                <span class="inline-block font-medium text-[var(--ltn__paragraph-color)]">
+                    Wishlist
+                </span>
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Wishlist ================= -->
+     
+    <section class="bg-white py-8 sm:py-12">
+        <div class="container-custom">
+    
+            <!-- Cart Items -->
+            <div class="divide-y divide-[var(--black-9)]">
+    
+                <!-- Product 1 -->
+                <div
+                    class="group grid grid-cols-1 justify-items-center items-center gap-5 py-6 text-center sm:grid-cols-[30px_125px_minmax(0,1fr)] sm:gap-6 lg:grid-cols-[30px_125px_minmax(250px,1fr)_130px_140px_190px] lg:gap-8 lg:py-6">
+                
+                    <!-- Remove -->
+                    <button type="button" aria-label="Remove product"
+                        class="order-1 flex cursor-pointer items-center justify-center justify-self-center text-lg text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)] lg:order-none">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                
+                    <!-- Product Image -->
+                    <div
+                        class="order-2 flex h-[145px] w-[125px] items-center justify-center justify-self-center overflow-hidden bg-[var(--white-7)] lg:order-none lg:h-[163px]">
+                        <img src="./src/assets/images/product1.png" alt="Brake Conversion Kit" class="h-full w-full object-contain p-3">
+                    </div>
+                
+                    <!-- Product Name -->
+                    <h3
+                        class="order-3 w-full justify-self-center text-center cursor-pointer font-[var(--ltn__heading-font)] hover:text-[var(--ltn__secondary-color)] text-lg font-medium text-[var(--ltn__heading-color)] lg:order-none lg:text-2xl">
+                        Brake Conversion Kit
+                    </h3>
+                
+                    <!-- Price -->
+                    <p
+                        class="order-4 justify-self-center text-center font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__paragraph-color)] lg:order-none lg:text-xl">
+                        $85.00
+                    </p>
+                
+                    <!-- Stock -->
+                    <p
+                        class="order-5 justify-self-center text-center font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__body-color)] lg:order-none lg:text-lg">
+                        In Stock
+                    </p>
+                
+                    <!-- Add to Cart -->
+                    <button type="button" data-action="add-cart"
+                        class="order-6 flex w-full cursor-pointer items-center justify-center justify-self-center bg-[var(--ltn__primary-color)] px-6 py-3 text-center font-[var(--ltn__paragraph-font)] text-base font-medium text-white transition-colors duration-300 hover:bg-[var(--ltn__secondary-color)] sm:col-start-3 lg:col-start-auto lg:order-none lg:w-[190px]">
+                        Add to Cart
+                    </button>
+                
+                </div>
+
+    
+                <!-- Product 2 -->
+                <div
+                    class="group grid grid-cols-1 justify-items-center items-center gap-5 py-6 text-center sm:grid-cols-[30px_125px_minmax(0,1fr)] sm:gap-6 lg:grid-cols-[30px_125px_minmax(250px,1fr)_130px_140px_190px] lg:gap-8 lg:py-6">
+                
+                    <!-- Remove -->
+                    <button type="button" aria-label="Remove product"
+                        class="order-1 flex cursor-pointer items-center justify-center justify-self-center text-lg text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)] lg:order-none">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                
+                    <!-- Product Image -->
+                    <div
+                        class="order-2 flex h-[145px] w-[125px] items-center justify-center justify-self-center overflow-hidden bg-[var(--white-7)] lg:order-none lg:h-[163px]">
+                        <img src="./src/assets/images/product2.png" alt="Shock Mount Insulator"
+                            class="h-full w-full object-contain p-3">
+                    </div>
+                
+                    <!-- Product Name -->
+                    <h3
+                        class="order-3 w-full cursor-pointer justify-self-center text-center font-[var(--ltn__heading-font)] text-lg font-medium text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)] lg:order-none lg:text-2xl">
+                        Shock Mount Insulator
+                    </h3>
+                
+                    <!-- Price -->
+                    <p
+                        class="order-4 justify-self-center text-center font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__paragraph-color)] lg:order-none lg:text-xl">
+                        $89.00
+                    </p>
+                
+                    <!-- Stock -->
+                    <p
+                        class="order-5 justify-self-center text-center font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__body-color)] lg:order-none lg:text-lg">
+                        In Stock
+                    </p>
+                
+                    <!-- Add to Cart -->
+                    <button type="button" data-action="add-cart"
+                        class="order-6 flex w-full cursor-pointer items-center justify-center justify-self-center bg-[var(--ltn__primary-color)] px-6 py-3 text-center font-[var(--ltn__paragraph-font)] text-base font-medium text-white transition-colors duration-300 hover:bg-[var(--ltn__secondary-color)] sm:col-start-3 lg:col-start-auto lg:order-none lg:w-[190px]">
+                        Add to Cart
+                    </button>
+                </div>
+                
+                
+                <!-- Product 3 -->
+                <div
+                    class="group grid grid-cols-1 justify-items-center items-center gap-5 py-6 text-center sm:grid-cols-[30px_125px_minmax(0,1fr)] sm:gap-6 lg:grid-cols-[30px_125px_minmax(250px,1fr)_130px_140px_190px] lg:gap-8 lg:py-6">
+                
+                    <!-- Remove -->
+                    <button type="button" aria-label="Remove product"
+                        class="order-1 flex cursor-pointer items-center justify-center justify-self-center text-lg text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)] lg:order-none">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                
+                    <!-- Product Image -->
+                    <div
+                        class="order-2 flex h-[145px] w-[125px] items-center justify-center justify-self-center overflow-hidden bg-[var(--white-7)] lg:order-none lg:h-[163px]">
+                        <img src="./src/assets/images/product3.png" alt="Tail Light Lens" class="h-full w-full object-contain p-3">
+                    </div>
+                
+                    <!-- Product Name -->
+                    <h3
+                        class="order-3 w-full cursor-pointer justify-self-center text-center font-[var(--ltn__heading-font)] text-lg font-medium text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)] lg:order-none lg:text-2xl">
+                        Tail Light Lens
+                    </h3>
+                
+                    <!-- Price -->
+                    <p
+                        class="order-4 justify-self-center text-center font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__paragraph-color)] lg:order-none lg:text-xl">
+                        $149.00
+                    </p>
+                
+                    <!-- Stock -->
+                    <p
+                        class="order-5 justify-self-center text-center font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__body-color)] lg:order-none lg:text-lg">
+                        In Stock
+                    </p>
+                
+                    <!-- Add to Cart -->
+                    <button type="button" data-action="add-cart"
+                        class="order-6 flex w-full cursor-pointer items-center justify-center justify-self-center bg-[var(--ltn__primary-color)] px-6 py-3 text-center font-[var(--ltn__paragraph-font)] text-base font-medium text-white transition-colors duration-300 hover:bg-[var(--ltn__secondary-color)] sm:col-start-3 lg:col-start-auto lg:order-none lg:w-[190px]">
+                        Add to Cart
+                    </button>
+                </div>
+
+    
+            </div>
+        </div>
+    </section>
+
+
+    <div id="brand"></div>
+
+    <!-- ====== Footer ====== -->
+    <div id="footer"></div>
+    
+    <!-- ====== Back To Top Button ====== -->
+    <div id="backToTop"></div>
+
+    <!-- Shop JavaScript -->
+    <script type="module" src="/src/js/shop.js"></script>
+</body>
+
+</html>

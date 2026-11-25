@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <!-- font-awesome -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+
+    <!-- ====== Navbar ====== -->
+    <div id="navbar"></div>
+
+    <!-- ====== PAGE TITLE ====== -->
+    <section class="bg-[var(--white-13)] py-12 sm:py-16">
+        <div class="container-custom text-center">
+            <h1 class="font-[var(--ltn__heading-font)] text-3xl font-semibold text-[var(--ltn__heading-color)] sm:text-4xl">
+                Products
+            </h1>
+    
+            <div
+                class="mt-[5px] flex items-center justify-center gap-2 font-[var(--ltn__body-font)] text-[14px] font-medium text-[var(--paragraph-color)]">
+                <a href="/"
+                    class="relative inline-block transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+    
+                <span class="text-[var(--ltn__paragraph-color)]">&gt;</span>
+    
+                <a href="/shop.html"
+                    class="relative inline-block transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Shop
+                </a>
+    
+                <span class="text-[var(--ltn__paragraph-color)]">&gt;</span>
+    
+                <span class="inline-block font-medium text-[var(--ltn__paragraph-color)]">
+                    Products
+                </span>
+            </div>
+        </div>
+    </section>
+    
+    
+    <!-- ====== PRODUCT DETAILS ====== -->
+    <section class="container-custom py-10 font-[var(--ltn__body-font)] sm:py-14">
+    
+        <div class="group grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10">
+    
+            <!-- PRODUCT GALLERY -->
+            <div class="flex flex-col gap-3 sm:flex-row sm:gap-3">
+    
+                <!-- Thumbnails -->
+                <div class="order-2 flex gap-2 sm:order-1 sm:w-[75px] sm:flex-col sm:gap-2">
+    
+                    <button type="button"
+                        class="product-thumbnail h-16 w-16 shrink-0 cursor-pointer border border-[var(--ltn__secondary-color)] bg-[var(--white)] p-1 sm:h-[75px] sm:w-full">
+                        <img src="/src/assets/images/product1.png" alt="Product thumbnail 1"
+                            class="h-full w-full object-contain">
+                    </button>
+    
+                    <button type="button"
+                        class="product-thumbnail h-16 w-16 shrink-0 cursor-pointer border border-transparent bg-[var(--section-bg-1)] p-1 transition hover:border-[var(--ltn__secondary-color)] sm:h-[75px] sm:w-full">
+                        <img src="/src/assets/images/product2.png" alt="Product thumbnail 2"
+                            class="h-full w-full object-contain">
+                    </button>
+    
+                    <button type="button"
+                        class="product-thumbnail h-16 w-16 shrink-0 cursor-pointer border border-transparent bg-[var(--section-bg-1)] p-1 transition hover:border-[var(--ltn__secondary-color)] sm:h-[75px] sm:w-full">
+                        <img src="/src/assets/images/product3.png" alt="Product thumbnail 3"
+                            class="h-full w-full object-contain">
+                    </button>
+    
+                    <button type="button"
+                        class="product-thumbnail h-16 w-16 shrink-0 cursor-pointer border border-transparent bg-[var(--section-bg-1)] p-1 transition hover:border-[var(--ltn__secondary-color)] sm:h-[75px] sm:w-full">
+                        <img src="/src/assets/images/product4.png" alt="Product thumbnail 4"
+                            class="h-full w-full object-contain">
+                    </button>
+    
+                </div>
+    
+                <!-- Main Image -->
+                <div
+                    class="order-1 flex h-[320px] flex-1 items-center justify-center bg-[var(--section-bg-1)] sm:order-2 sm:h-[360px] lg:h-[430px]">
+    
+                    <img id="mainProductImage" src="/src/assets/images/product1.png" alt="Pink Flower Tree Red"
+                        class="h-full w-full object-contain p-3 transition-opacity duration-300">
+    
+                </div>
+    
+            </div>
+    
+            <!-- PRODUCT INFORMATION -->
+            <div>
+    
+                <!-- Product Name: h3 required by existing addtocart.js -->
+                <h3
+                    class="font-[var(--ltn__heading-font)] text-2xl font-semibold text-[var(--ltn__heading-color)] sm:text-3xl">
+                    Pink Flower Tree Red
+                </h3>
+    
+                <!-- Price and Rating -->
+                <div class="mt-3 flex flex-wrap items-center gap-3">
+    
+                    <span class="text-xl font-semibold text-[var(--ltn__secondary-color)]">
+                        $49.00
+                    </span>
+    
+                    <del class="text-base text-[var(--white-10)]">$85.00</del>
+    
+                    <div class="flex items-center gap-1 text-sm text-[var(--ratings)]">
+                        <span>☆☆☆☆☆</span>
+                        <span class="text-[var(--ltn__body-color)]">(95 Reviews)</span>
+                    </div>
+    
+                </div>
+    
+                <!-- Description -->
+                <p class="mt-5 font-[var(--ltn__paragraph-font)] text-base leading-7 text-[var(--ltn__body-color)]">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Dignissimos repellendus repudiandae incidunt quidem pariatur
+                    expedita, quo quis modi tempore non.
+                </p>
+    
+                <!-- Color -->
+                <div class="mt-7">
+    
+                    <h3
+                        class="mb-5 border-b border-[var(--white-16)] pb-3 font-[var(--ltn__heading-font)] text-lg font-semibold text-[var(--ltn__heading-color)]">
+                        Color
+                    </h3>
+    
+                    <div class="flex flex-wrap items-center gap-3">
+    
+                        <button type="button" aria-label="Pink"
+                            class="h-8 w-8 cursor-pointer rounded-full border-2 border-[var(--ltn__secondary-color)] bg-[var(--ltn__secondary-color)] ring-2 ring-[var(--white-16)] transition hover:scale-110"></button>
+    
+                        <button type="button" aria-label="Green"
+                            class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--green-2)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+    
+                        <button type="button" aria-label="Purple"
+                            class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--blue-2)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+    
+                        <button type="button" aria-label="White"
+                            class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--white)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+    
+                        <button type="button" aria-label="Red"
+                            class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--red)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+    
+                        <button type="button" aria-label="Yellow"
+                            class="h-8 w-8 cursor-pointer rounded-full border border-[var(--white-16)] bg-[var(--yellow)] transition hover:scale-110 hover:border-[var(--ltn__secondary-color)]"></button>
+    
+                    </div>
+    
+                </div>
+    
+                <!-- Size -->
+                <div class="mt-8">
+    
+                    <h3
+                        class="mb-5 border-b border-[var(--white-16)] pb-3 font-[var(--ltn__heading-font)] text-lg font-semibold text-[var(--ltn__heading-color)]">
+                        Size
+                    </h3>
+    
+                    <ul class="flex flex-wrap items-center gap-3 text-[var(--ltn__body-color)]">
+    
+                        <li>
+                            <button type="button"
+                                class="flex h-10 min-w-10 cursor-pointer items-center justify-center border border-[var(--white-16)] px-3 text-base transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+                                S
+                            </button>
+                        </li>
+    
+                        <li>
+                            <button type="button"
+                                class="flex h-10 min-w-10 cursor-pointer items-center justify-center border border-[var(--white-16)] px-3 text-base transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+                                M
+                            </button>
+                        </li>
+    
+                        <li>
+                            <button type="button"
+                                class="flex h-10 min-w-10 cursor-pointer items-center justify-center border border-[var(--white-16)] px-3 text-base transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+                                L
+                            </button>
+                        </li>
+    
+                        <li>
+                            <button type="button"
+                                class="flex h-10 min-w-10 cursor-pointer items-center justify-center border border-[var(--white-16)] px-3 text-base transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+                                XL
+                            </button>
+                        </li>
+    
+                        <li>
+                            <button type="button"
+                                class="flex h-10 min-w-10 cursor-pointer items-center justify-center border border-[var(--white-16)] px-3 text-base transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+                                XXL
+                            </button>
+                        </li>
+    
+                    </ul>
+    
+                </div>
+    
+                <!-- Quantity and Cart -->
+                <div class="mt-8 flex flex-wrap items-center gap-3">
+    
+                    
+                    <!-- Quantity -->
+                    <div class="flex h-11 items-center border border-[var(--border-color-8)]">
+                    
+                        <button type="button" data-action="decrease-quantity" aria-label="Decrease quantity"
+                            class="cursor-pointer px-3 text-base text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                    
+                        <span id="productQuantity" class="min-w-8 px-2 text-center text-base text-[var(--ltn__heading-color)]">
+                            02
+                        </span>
+                    
+                        <button type="button" data-action="increase-quantity" aria-label="Increase quantity"
+                            class="cursor-pointer px-3 text-base text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                    
+                    </div>
+    
+                    <!-- Add to Cart -->
+                    <button type="button" data-action="add-cart" aria-label="Add to cart"
+                        class="h-11 cursor-pointer bg-[var(--ltn__secondary-color)] px-5 text-sm font-semibold uppercase tracking-wide text-[var(--white)] transition hover:bg-[var(--ltn__primary-color)]">
+                        Add to Cart
+                    </button>
+    
+                    <!-- Wishlist -->
+                    <button type="button" aria-label="Add to wishlist"
+                        class="flex h-11 w-12 cursor-pointer items-center justify-center border border-[var(--border-color-8)] text-lg text-[var(--ltn__primary-color)] transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)]">
+                        <i class="fa-regular fa-heart text-lg"></i>
+                    </button>
+    
+                </div>
+    
+                <!-- Share -->
+                <div class="mt-6 flex items-center gap-4 text-sm text-[var(--ltn__body-color)]">
+    
+                    <span class="font-semibold text-[var(--ltn__heading-color)]">Share:</span>
+    
+                    <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" class="transition hover:text-[var(--ltn__secondary-color)]"><i class="fa-brands fa-instagram"></i></a>
+    
+                </div>
+    
+                <!-- Product Information -->
+                <div class="mt-7 space-y-4 border-t border-[var(--white-16)] pt-5 text-sm text-[var(--ltn__body-color)]">
+    
+                    <div class="flex flex-wrap gap-8">
+                        <span class="w-20">SKU:</span>
+                        <span class="text-[var(--ltn__heading-color)]">12345</span>
+                    </div>
+    
+                    <div class="flex flex-wrap gap-8">
+                        <span class="w-20">Categories:</span>
+                        <span class="text-[var(--ltn__heading-color)]">Flower</span>
+                    </div>
+    
+                    <div class="flex flex-wrap gap-8">
+                        <span class="w-20">Tags:</span>
+                        <span class="text-[var(--ltn__heading-color)]">Love, Flower, Heart</span>
+                    </div>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+    
+        <!-- DESCRIPTION / REVIEWS / SHIPPING -->
+        <div class="mt-14">
+    
+            <!-- Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 border-y border-[var(--white-16)]">
+    
+                <button type="button" data-tab="description"
+                    class="product-tab cursor-pointer bg-[var(--ltn__secondary-color)] px-5 py-3 text-sm font-semibold text-[var(--white)]">
+                    Description
+                </button>
+    
+                <button type="button" data-tab="reviews"
+                    class="product-tab cursor-pointer bg-[var(--ltn__primary-color)] px-5 py-3 text-sm font-semibold text-[var(--white)] transition hover:bg-[var(--ltn__secondary-color)]">
+                    Reviews
+                </button>
+    
+                <button type="button" data-tab="shipping"
+                    class="product-tab cursor-pointer bg-[var(--ltn__primary-color)] px-5 py-3 text-sm font-semibold text-[var(--white)] transition hover:bg-[var(--ltn__secondary-color)]">
+                    Shipping
+                </button>
+    
+            </div>
+    
+            <!-- Tab Contents -->
+            <div class="px-2 py-7 sm:px-3">
+    
+                <!-- Description -->
+                <div id="description" class="product-tab-content">
+                    <p class="font-[var(--ltn__paragraph-font)] text-base leading-7 text-[var(--ltn__body-color)]">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                        ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                        Duis aute irure dolor in reprehenderit in voluptate velit
+                        esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+                        occaecat cupidatat non proident, sunt in culpa qui officia
+                        deserunt mollit anim id est laborum. Sed ut perspiciatis
+                        unde omnis iste natus error sit voluptatem accusantium
+                        doloremque laudantium, totam rem aperiam, eaque ipsa quae
+                        ab illo inventore veritatis et quasi architecto beatae
+                        vitae dicta sunt explicabo.
+                    </p>
+                </div>
+    
+                <!-- Reviews -->
+                <div id="reviews" class="product-tab-content hidden">
+    
+                    <h3 class="mb-5 font-[var(--ltn__heading-font)] text-lg font-semibold text-[var(--ltn__heading-color)]">
+                        Customer Reviews
+                    </h3>
+    
+                    <div class="space-y-5">
+    
+                        <div class="border-b border-[var(--white-16)] pb-5">
+                            <div class="mb-2 flex items-center justify-between">
+                                <span class="font-semibold text-[var(--ltn__heading-color)]">John Doe</span>
+                                <span class="text-sm text-[var(--ltn__secondary-color)]">☆☆☆☆☆</span>
+                            </div>
+    
+                            <p class="text-base leading-7 text-[var(--ltn__body-color)]">
+                                Beautiful flowers and excellent quality. I really loved this product.
+                            </p>
+                        </div>
+    
+                        <div class="border-b border-[var(--white-16)] pb-5">
+                            <div class="mb-2 flex items-center justify-between">
+                                <span class="font-semibold text-[var(--ltn__heading-color)]">Jane Smith</span>
+                                <span class="text-sm text-[var(--ltn__secondary-color)]">☆☆☆☆☆</span>
+                            </div>
+    
+                            <p class="text-base leading-7 text-[var(--ltn__body-color)]">
+                                The flowers were fresh and beautifully arranged. Highly recommended!
+                            </p>
+                        </div>
+    
+                    </div>
+    
+                </div>
+    
+                <!-- Shipping -->
+                <div id="shipping" class="product-tab-content hidden">
+    
+                    <h3 class="mb-5 font-[var(--ltn__heading-font)] text-lg font-semibold text-[var(--ltn__heading-color)]">
+                        Shipping Information
+                    </h3>
+    
+                    <p class="mb-4 text-base leading-7 text-[var(--ltn__body-color)]">
+                        We carefully pack every flower arrangement to ensure it reaches you in perfect condition.
+                    </p>
+    
+                    <ul class="list-inside list-disc space-y-3 text-base leading-7 text-[var(--ltn__body-color)]">
+                        <li>Standard delivery: 3–5 business days.</li>
+                        <li>Orders are carefully packed before dispatch.</li>
+                        <li>Delivery availability depends on your location.</li>
+                        <li>Shipping updates will be shared after dispatch.</li>
+                    </ul>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+
+
+    <!-- RELATED PRODUCTS -->
+    <section class="related-products mt-12 mb-12 sm:mt-16 sm:mb-16">
+    
+        <div class="mb-12 text-center">
+    
+            <h2
+                class="font-[var(--ltn__heading-font)] text-2xl font-bold lowercase text-[var(--ltn__heading-color)] sm:text-3xl">
+                related products
+            </h2>
+    
+            <div class="mx-auto mt-2 h-[2px] w-[90px] bg-[var(--ltn__secondary-color)]"></div>
+    
+        </div>
+    
+        <!-- Slider Container -->
+        <div class="container-custom relative">
+    
+            <!-- Previous Button -->
+            <button
+                class="related-prev cursor-pointer absolute -left-2 top-[35%] z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border-color-8)] bg-[var(--white)] text-[var(--ltn__primary-color)] transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)] sm:-left-2 lg:-left-[35px]"
+                type="button" aria-label="Previous products">
+    
+                        <i class="fa-solid fa-chevron-left"></i>
+
+    
+            </button>
+    
+            <!-- Swiper -->
+            <div class="swiper relatedSwiper overflow-hidden">
+    
+                <div class="swiper-wrapper">
+    
+                    <!-- Product 1 -->
+                    <div class="swiper-slide">
+                    
+                        <article class="group text-left">
+                    
+                            <!-- Product Image -->
+                            <div
+                                class="related-product-image relative h-[280px] w-full overflow-hidden bg-[var(--section-bg-1)] sm:h-[320px] lg:h-[350px]">
+                    
+                                <span class="absolute left-0 top-4 z-10 bg-[var(--green-2)] px-3 py-1 text-xs font-semibold text-white">
+                                    12%
+                                </span>
+                    
+                                <img src="/src/assets/images/product1.png" alt="The White Rose"
+                                    class="product-image h-full w-full object-contain transition-transform duration-500 hover:scale-110">
+                    
+                                <!-- Product Actions -->
+                                <div class="related-product-actions">
+                    
+                                    <!-- Quick View -->
+                                    <button type="button" data-action="quick-view" aria-label="Quick view product"
+                                        class="related-action-btn">
+                                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                                    </button>
+                    
+                                    <!-- Add to Cart -->
+                                    <button type="button" data-action="add-cart" aria-label="Add to cart" class="related-action-btn">
+                                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                                    </button>
+                    
+                                    <!-- Wishlist -->
+                                    <button type="button" data-action="add-to-wishlist" aria-label="Add to wishlist"
+                                        class="related-action-btn">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                    
+                                </div>
+                    
+                            </div>
+                    
+                            <!-- Product Details -->
+                            <div class="mt-6">
+                    
+                                <div class="mb-2 text-sm tracking-wide text-[var(--ltn__primary-color)]">
+                                    ☆☆☆☆☆
+                                </div>
+                    
+                                <h3
+                                    class="border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__body-font)] text-sm font-medium uppercase text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+                                    THE WHITE ROSE
+                                </h3>
+                    
+                                <p class="mt-3 font-[var(--ltn__body-font)] text-base font-semibold text-[var(--ltn__primary-color)]">
+                                    $16.00
+                                    <del class="ml-1 text-sm font-normal text-[var(--white-10)]">$19.00</del>
+                                </p>
+                    
+                            </div>
+                    
+                        </article>
+                    
+                    </div>
+
+    
+                    <!-- Product 2 -->
+                    <div class="swiper-slide">
+                    
+                        <article class="group text-left">
+                    
+                            <!-- Product Image -->
+                            <div
+                                class="related-product-image relative h-[280px] w-full overflow-hidden bg-[var(--section-bg-1)] sm:h-[320px] lg:h-[350px]">
+                    
+                                <span
+                                    class="absolute left-0 top-4 z-10 bg-[var(--ltn__secondary-color)] px-3 py-1 text-xs font-semibold text-white">
+                                    HOT
+                                </span>
+                    
+                                <img src="/src/assets/images/product2.png" alt="Red Rose Bouquet"
+                                    class="product-image h-full w-full object-contain transition-transform duration-500 hover:scale-110">
+                    
+                                <!-- Product Actions -->
+                                <div class="related-product-actions">
+                    
+                                    <button type="button" data-action="quick-view" aria-label="Quick view product"
+                                        class="related-action-btn">
+                                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-cart" aria-label="Add to cart" class="related-action-btn">
+                                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-to-wishlist" aria-label="Add to wishlist"
+                                        class="related-action-btn">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                    
+                                </div>
+                    
+                            </div>
+                    
+                            <!-- Product Details -->
+                            <div class="mt-6">
+                    
+                                <div class="mb-2 text-sm tracking-wide text-[var(--ltn__primary-color)]">
+                                    ☆☆☆☆☆
+                                </div>
+                    
+                                <h3
+                                    class="border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__body-font)] text-sm font-medium uppercase text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+                                    RED ROSE BOUQUET
+                                </h3>
+                    
+                                <p class="mt-3 font-[var(--ltn__body-font)] text-base font-semibold text-[var(--ltn__primary-color)]">
+                                    $20.00
+                                </p>
+                    
+                            </div>
+                    
+                        </article>
+                    
+                    </div>
+                    
+                    
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                    
+                        <article class="group text-left">
+                    
+                            <!-- Product Image -->
+                            <div
+                                class="related-product-image relative h-[280px] w-full overflow-hidden bg-[var(--section-bg-1)] sm:h-[320px] lg:h-[350px]">
+                    
+                                <span
+                                    class="absolute left-0 top-4 z-10 bg-[var(--ltn__secondary-color)] px-3 py-1 text-xs font-semibold text-white">
+                                    HOT
+                                </span>
+                    
+                                <img src="/src/assets/images/product3.png" alt="Heart's Desire"
+                                    class="product-image h-full w-full object-contain transition-transform duration-500 hover:scale-110">
+                    
+                                <!-- Product Actions -->
+                                <div class="related-product-actions">
+                    
+                                    <button type="button" data-action="quick-view" aria-label="Quick view product"
+                                        class="related-action-btn">
+                                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-cart" aria-label="Add to cart" class="related-action-btn">
+                                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-to-wishlist" aria-label="Add to wishlist"
+                                        class="related-action-btn">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                    
+                                </div>
+                    
+                            </div>
+                    
+                            <!-- Product Details -->
+                            <div class="mt-6">
+                    
+                                <div class="mb-2 text-sm tracking-wide text-[var(--ltn__primary-color)]">
+                                    ☆☆☆☆☆
+                                </div>
+                    
+                                <h3
+                                    class="border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__body-font)] text-sm font-medium uppercase text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+                                    HEART'S DESIRE
+                                </h3>
+                    
+                                <p class="mt-3 font-[var(--ltn__body-font)] text-base font-semibold text-[var(--ltn__primary-color)]">
+                                    $15.00
+                                </p>
+                    
+                            </div>
+                    
+                        </article>
+                    
+                    </div>
+                    
+                    
+                    <!-- Product 4 -->
+                    <div class="swiper-slide">
+                    
+                        <article class="group text-left">
+                    
+                            <!-- Product Image -->
+                            <div
+                                class="related-product-image relative h-[280px] w-full overflow-hidden bg-[var(--section-bg-1)] sm:h-[320px] lg:h-[350px]">
+                    
+                                <span class="absolute left-0 top-4 z-10 bg-[var(--green-2)] px-3 py-1 text-xs font-semibold text-white">
+                                    10%
+                                </span>
+                    
+                                <img src="/src/assets/images/product4.png" alt="Pink Flower Tree"
+                                    class="product-image h-full w-full object-contain transition-transform duration-500 hover:scale-110">
+                    
+                                <!-- Product Actions -->
+                                <div class="related-product-actions">
+                    
+                                    <button type="button" data-action="quick-view" aria-label="Quick view product"
+                                        class="related-action-btn">
+                                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-cart" aria-label="Add to cart" class="related-action-btn">
+                                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-to-wishlist" aria-label="Add to wishlist"
+                                        class="related-action-btn">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                    
+                                </div>
+                    
+                            </div>
+                    
+                            <!-- Product Details -->
+                            <div class="mt-6">
+                    
+                                <div class="mb-2 text-sm tracking-wide text-[var(--ltn__primary-color)]">
+                                    ☆☆☆☆☆
+                                </div>
+                    
+                                <h3
+                                    class="border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__body-font)] text-sm font-medium uppercase text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+                                    PINK FLOWER TREE
+                                </h3>
+                    
+                                <p class="mt-3 font-[var(--ltn__body-font)] text-base font-semibold text-[var(--ltn__primary-color)]">
+                                    $18.00
+                                    <del class="ml-1 text-sm font-normal text-[var(--white-10)]">$21.00</del>
+                                </p>
+                    
+                            </div>
+                    
+                        </article>
+                    
+                    </div>
+                    
+                    
+                    <!-- Product 5 -->
+                    <div class="swiper-slide">
+                    
+                        <article class="group text-left">
+                    
+                            <!-- Product Image -->
+                            <div
+                                class="related-product-image relative h-[280px] w-full overflow-hidden bg-[var(--section-bg-1)] sm:h-[320px] lg:h-[350px]">
+                    
+                                <span class="absolute left-0 top-4 z-10 bg-[var(--green-2)] px-3 py-1 text-xs font-semibold text-white">
+                                    10%
+                                </span>
+                    
+                                <img src="/src/assets/images/product9.png" alt="Pink Flower Tree"
+                                    class="product-image h-full w-full object-contain transition-transform duration-500 hover:scale-110">
+                    
+                                <!-- Product Actions -->
+                                <div class="related-product-actions">
+                    
+                                    <button type="button" data-action="quick-view" aria-label="Quick view product"
+                                        class="related-action-btn">
+                                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-cart" aria-label="Add to cart" class="related-action-btn">
+                                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                                    </button>
+                    
+                                    <button type="button" data-action="add-to-wishlist" aria-label="Add to wishlist"
+                                        class="related-action-btn">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                    
+                                </div>
+                    
+                            </div>
+                    
+                            <!-- Product Details -->
+                            <div class="mt-6">
+                    
+                                <div class="mb-2 text-sm tracking-wide text-[var(--ltn__primary-color)]">
+                                    ☆☆☆☆☆
+                                </div>
+                    
+                                <h3
+                                    class="border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__body-font)] text-sm font-medium uppercase text-[var(--ltn__heading-color)] transition-colors hover:text-[var(--ltn__secondary-color)]">
+                                    PINK FLOWER TREE
+                                </h3>
+                    
+                                <p class="mt-3 font-[var(--ltn__body-font)] text-base font-semibold text-[var(--ltn__primary-color)]">
+                                    $18.00
+                                    <del class="ml-1 text-sm font-normal text-[var(--white-10)]">$21.00</del>
+                                </p>
+                    
+                            </div>
+                    
+                        </article>
+                    
+                    </div>
+
+                </div>
+    
+            </div>
+    
+            <!-- Next Button -->
+            <button
+                class="related-next cursor-pointer absolute -right-2 top-[35%] z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border-color-8)] bg-[var(--white)] text-[var(--ltn__primary-color)] transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-[var(--white)] sm:-right-2 lg:-right-[35px]"
+                type="button" aria-label="Next products">
+    
+                        <i class="fa-solid fa-chevron-right"></i>
+
+    
+            </button>
+    
+        </div>
+    
+    </section>
+
+    <div id="brand"></div>
+
+    <div id="footer"></div>
+
+    <!-- ====== Back To Top Button ====== -->
+    <div id="backToTop"></div>
+
+    <!-- Shop JavaScript -->
+    <script type="module" src="/src/js/product-details.js"></script>
+</body>
+</html>

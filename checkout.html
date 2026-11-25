@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Page</title>
+    <!-- font-awesome -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ====== Navbar ====== -->
+    <div id="navbar"></div>
+
+
+    <!-- ================= ACCOUNT ================= -->
+    <section class="bg-[var(--white-13)] py-12 sm:py-16">
+    
+        <div class="container-custom text-center">
+    
+            <h1 class="font-[var(--ltn__heading-font)] text-3xl font-semibold text-[var(--ltn__heading-color)] sm:text-4xl">
+                Checkout
+            </h1>
+    
+            <div
+                class="mt-[5px] flex items-center justify-center gap-2 font-[var(--ltn__body-font)] text-[14px] font-medium text-[var(--ltn__paragraph-color)]">
+    
+                <a href="./index.html"
+                    class="relative inline-block transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+    
+                <span class="text-[var(--ltn__paragraph-color)]">&gt;</span>
+    
+                <span class="inline-block font-medium text-[var(--ltn__paragraph-color)]">
+                    Checkout
+                </span>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+
+    <section class="w-full bg-[var(--white)] py-12 sm:py-16">
+    
+        <div class="container-custom">
+    
+            <!-- ======== RETURNING CUSTOMER LOGIN ========= -->
+    
+            <div class="mb-4">
+    
+                <div class="bg-[var(--section-bg-1)] px-4 py-4 text-base">
+    
+                    <span class="font-[var(--ltn__body-font)] text-[var(--ltn__heading-color)]">
+                        Returning customer?
+                    </span>
+    
+                    <button type="button" id="loginToggle"
+                        class="cursor-pointer font-[var(--ltn__body-font)] text-[var(--ltn__secondary-color)] hover:underline">
+                        Click here to login
+                    </button>
+    
+                </div>
+    
+                <!-- Login Form -->
+                <div id="loginForm" class="mt-3 hidden border border-[var(--border-color-8)] p-5 sm:p-8">
+    
+                    <p class="mb-5 text-base text-[var(--ltn__body-color)]">
+                        Please login your account.
+                    </p>
+    
+                    <form class="space-y-5">
+    
+                        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+    
+                            <input type="text" placeholder="Username or email"
+                                class="w-full bg-[var(--section-bg-1)] px-4 py-3 text-sm text-[var(--ltn__heading-color)] outline-none placeholder:text-[var(--ltn__primary-color)] focus:border focus:border-[var(--ltn__secondary-color)]">
+    
+                            <input type="password" placeholder="Password"
+                                class="w-full bg-[var(--section-bg-1)] px-4 py-3 text-sm text-[var(--ltn__heading-color)] outline-none placeholder:text-[var(--ltn__primary-color)] focus:border focus:border-[var(--ltn__secondary-color)]">
+    
+                        </div>
+    
+                        <div class="flex flex-wrap items-center gap-5">
+    
+                            <button type="submit"
+                                class="bg-[var(--ltn__secondary-color)] px-9 py-3 text-sm font-semibold uppercase text-[var(--white)] transition hover:bg-[var(--ltn__primary-color)]">
+                                <a href="/login.html">Login</a>
+                            </button>
+    
+                            <label class="flex cursor-pointer items-center gap-2 text-sm text-[var(--ltn__body-color)]">
+                                <input type="checkbox" class="accent-[var(--ltn__secondary-color)]">
+                                Remember me
+                            </label>
+    
+                        </div>
+    
+                        <a href="#" class="inline-block text-sm text-[var(--ltn__secondary-color)] hover:underline">
+                            Lost your password?
+                        </a>
+    
+                    </form>
+    
+                </div>
+    
+            </div>
+    
+    
+            <!-- ======== COUPON CODE ========= -->
+    
+            <div class="mb-12">
+    
+                <div class="bg-[var(--section-bg-1)] px-4 py-4 text-base">
+    
+                    <span class="font-[var(--ltn__body-font)] text-[var(--ltn__heading-color)]">
+                        Have a coupon?
+                    </span>
+    
+                    <button type="button" id="couponToggle"
+                        class="cursor-pointer font-[var(--ltn__body-font)] text-[var(--ltn__secondary-color)] hover:underline">
+                        Click here to enter your code
+                    </button>
+    
+                </div>
+    
+                <!-- Coupon Form -->
+                <div id="couponForm" class="mt-3 hidden border border-[var(--border-color-8)] p-5 sm:p-8">
+    
+                    <p class="mb-5 text-base text-[var(--ltn__body-color)]">
+                        If you have a coupon code, please apply it below.
+                    </p>
+    
+                    <form class="space-y-4">
+    
+                        <input type="text" placeholder="Coupon code"
+                            class="w-full bg-[var(--section-bg-1)] px-4 py-3 text-sm text-[var(--ltn__heading-color)] outline-none placeholder:text-[var(--ltn__primary-color)] focus:border focus:border-[var(--ltn__secondary-color)]">
+    
+                        <button type="submit"
+                            class="cursor-pointer bg-[var(--ltn__primary-color)] px-8 py-3 text-sm font-semibold uppercase text-[var(--white)] transition hover:bg-[var(--ltn__secondary-color)]">
+                            Apply Coupon
+                        </button>
+    
+                    </form>
+    
+                </div>
+    
+            </div>
+    
+    
+            <!-- ======== BILLING DETAILS ========= -->
+    
+            <div class="mb-12">
+    
+                <h2
+                    class="mb-6 inline-block border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__heading-font)] text-2xl font-semibold text-[var(--ltn__heading-color)]">
+                    Billing Details
+                </h2>
+    
+                <div class="border border-[var(--border-color-8)] p-5 sm:p-8">
+    
+                    <h3 class="mb-5 font-[var(--ltn__heading-font)] text-lg font-medium text-[var(--ltn__heading-color)]">
+                        Personal Information
+                    </h3>
+    
+                    <form class="space-y-6">
+    
+                        <!-- Personal Information -->
+                        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+    
+                            <input type="text" placeholder="First name" class="checkout-input">
+    
+                            <input type="text" placeholder="Last name" class="checkout-input">
+    
+                            <input type="email" placeholder="Email address" class="checkout-input">
+    
+                            <input type="tel" placeholder="Phone number" class="checkout-input">
+    
+                            <input type="text" placeholder="Company name (optional)" class="checkout-input">
+    
+                            <input type="text" placeholder="Company address (optional)" class="checkout-input">
+    
+                        </div>
+    
+                        <!-- Country -->
+                        <div>
+    
+                            <label class="mb-3 block text-base font-medium text-[var(--ltn__heading-color)]">
+                                Country
+                            </label>
+    
+                            <select class="checkout-select w-full sm:w-72">
+                                <option value="">Select Country</option>
+                                <option value="India">India</option>
+                                <option value="USA">United States</option>
+                                <option value="UK">United Kingdom</option>
+                                <option value="Canada">Canada</option>
+                            </select>
+    
+                        </div>
+    
+                        <!-- Address -->
+                        <div>
+    
+                            <label class="mb-3 block text-base font-medium text-[var(--ltn__heading-color)]">
+                                Address
+                            </label>
+    
+                            <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+    
+                                <input type="text" placeholder="House number and street name" class="checkout-input">
+    
+                                <input type="text" placeholder="Apartment, suite, unit, etc. (optional)"
+                                    class="checkout-input">
+    
+                            </div>
+    
+                        </div>
+    
+                        <!-- Town / State / Zip -->
+                        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+    
+                            <div>
+                                <label class="mb-3 block text-base font-medium text-[var(--ltn__heading-color)]">
+                                    Town/City
+                                </label>
+                                <input type="text" placeholder="City" class="checkout-input">
+                            </div>
+    
+                            <div>
+                                <label class="mb-3 block text-base font-medium text-[var(--ltn__heading-color)]">
+                                    State
+                                </label>
+                                <input type="text" placeholder="State" class="checkout-input">
+                            </div>
+    
+                            <div>
+                                <label class="mb-3 block text-base font-medium text-[var(--ltn__heading-color)]">
+                                    Zip
+                                </label>
+                                <input type="text" placeholder="Zip" class="checkout-input">
+                            </div>
+    
+                        </div>
+    
+                        <!-- Create Account -->
+                        <label class="flex cursor-pointer items-center gap-2 text-base text-[var(--ltn__body-color)]">
+                            <input type="checkbox" class="accent-[var(--ltn__secondary-color)]">
+                            Create an account?
+                        </label>
+    
+                        <!-- Order Notes -->
+                        <div>
+    
+                            <label class="mb-3 block text-base font-medium text-[var(--ltn__heading-color)]">
+                                Order Notes (optional)
+                            </label>
+    
+                            <textarea rows="4" placeholder="Notes about your order, e.g. special notes for delivery."
+                                class="checkout-input resize-y"></textarea>
+    
+                        </div>
+    
+                    </form>
+    
+                </div>
+    
+            </div>
+    
+    
+            <!-- ======== PAYMENT METHOD & CART TOTALS ========= -->
+    
+            <div class="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16">
+    
+                <!-- Payment Method -->
+                <div>
+    
+                    <h2
+                        class="mb-6 inline-block border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__heading-font)] text-2xl font-semibold text-[var(--ltn__heading-color)]">
+                        Payment Method
+                    </h2>
+    
+                    <div class="border border-[var(--border-color-8)]">
+    
+                        <label
+                            class="flex cursor-pointer items-center gap-3 border-b border-[var(--border-color-8)] p-4 text-base font-medium text-[var(--ltn__heading-color)]">
+                            <input type="radio" name="payment" value="check" class="accent-[var(--ltn__secondary-color)]">
+                            Check payments
+                        </label>
+    
+                        <label class="block cursor-pointer border-b border-[var(--border-color-8)] p-4">
+    
+                            <span class="flex items-center gap-3 text-base font-medium text-[var(--ltn__heading-color)]">
+                                <input type="radio" name="payment" value="cod" checked
+                                    class="accent-[var(--ltn__secondary-color)]">
+                                Cash on delivery
+                            </span>
+    
+                            <p class="mt-3 border border-[var(--border-color-8)] p-4 text-sm text-[var(--ltn__body-color)]">
+                                Pay with cash upon delivery.
+                            </p>
+    
+                        </label>
+    
+                        <label
+                            class="flex cursor-pointer items-center gap-3 p-4 text-base font-medium text-[var(--ltn__heading-color)]">
+                            <input type="radio" name="payment" value="paypal" class="accent-[var(--ltn__secondary-color)]">
+                            PayPal
+                        </label>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <!-- Cart Totals -->
+                <div>
+    
+                    <h2
+                        class="mb-6 inline-block border-b border-[var(--border-color-8)] pb-3 font-[var(--ltn__heading-font)] text-2xl font-semibold text-[var(--ltn__heading-color)]">
+                        Cart Totals
+                    </h2>
+    
+                    <div class="text-base">
+    
+                        <div class="flex justify-between border-b border-[var(--border-color-8)] py-3">
+                            <span class="text-[var(--ltn__body-color)]">Erika Convention Kit × 2</span>
+                            <span class="font-medium text-[var(--ltn__heading-color)]">$298.00</span>
+                        </div>
+    
+                        <div class="flex justify-between border-b border-[var(--border-color-8)] py-3">
+                            <span class="text-[var(--ltn__body-color)]">OE Replica Wheels × 2</span>
+                            <span class="font-medium text-[var(--ltn__heading-color)]">$170.00</span>
+                        </div>
+    
+                        <div class="flex justify-between border-b border-[var(--border-color-8)] py-3">
+                            <span class="text-[var(--ltn__body-color)]">Wheel Bearing Retainer × 2</span>
+                            <span class="font-medium text-[var(--ltn__heading-color)]">$120.00</span>
+                        </div>
+    
+                        <div class="flex justify-between border-b border-[var(--border-color-8)] py-3">
+                            <span class="text-[var(--ltn__body-color)]">Shipping and Handling</span>
+                            <span class="font-medium text-[var(--ltn__heading-color)]">$15.00</span>
+                        </div>
+    
+                        <div class="flex justify-between border-b border-[var(--border-color-8)] py-3">
+                            <span class="text-[var(--ltn__body-color)]">Vat</span>
+                            <span class="font-medium text-[var(--ltn__heading-color)]">$30.00</span>
+                        </div>
+    
+                        <div class="flex justify-between border-b border-[var(--border-color-8)] py-4 font-bold">
+                            <span class="text-[var(--ltn__heading-color)]">Order Total</span>
+                            <span class="text-[var(--ltn__heading-color)]">$633.00</span>
+                        </div>
+    
+                    </div>
+    
+                </div>
+    
+            </div>
+    
+    
+            <!-- ======== PLACE ORDER ========= -->
+    
+            <div class="mt-8">
+    
+                <p class="mb-5 max-w-2xl text-sm leading-7 text-[var(--ltn__body-color)]">
+                    Your personal data will be used to process your order, support your experience throughout this website,
+                    and for other purposes described in our privacy policy.
+                </p>
+    
+                <button type="button"
+                    class="cursor-pointer bg-[var(--ltn__secondary-color)] px-10 py-4 text-sm font-semibold uppercase text-[var(--white)] transition hover:bg-[var(--ltn__primary-color)]">
+                    Place Order
+                </button>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+
+
+
+    <div id="brand"></div>
+
+    <div id="footer"></div>
+
+    <!-- ====== Back To Top Button ====== -->
+    <div id="backToTop"></div>
+
+    <!-- Shop JavaScript -->
+    <script type="module" src="/src/js/checkout.js"></script>
+</body>
+
+</html>

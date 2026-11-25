@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart Page</title>
+     <!-- font-awesome -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+<body class="bg-white">
+
+    <!-- ====== Navbar ====== -->
+    <div id="navbar"></div>
+
+    <!-- ====== PAGE TITLE ====== -->
+    <section class="bg-[var(--white-13)] py-12 sm:py-16">
+    
+        <div class="container-custom text-center">
+    
+            <h1 class="font-[var(--ltn__heading-font)] text-3xl font-semibold text-[var(--ltn__heading-color)] sm:text-4xl">
+                Cart
+            </h1>
+    
+            <div
+                class="mt-[5px] flex items-center justify-center gap-2 font-[var(--ltn__body-font)] text-[14px] font-medium text-[var(--ltn__paragraph-color)]">
+    
+                <a href="/"
+                    class="relative inline-block transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+    
+                <span class="text-[var(--ltn__paragraph-color)]">&gt;</span>
+    
+                <span class="inline-block font-medium text-[var(--ltn__paragraph-color)]">
+                    Cart
+                </span>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+    <!-- =========== SHOPPING CART =========== -->
+    <section class="container-custom py-10 sm:py-14">
+    
+        <!-- Cart Products -->
+        <div class="w-full">
+        
+            <!-- Product 1 -->
+            <div data-cart-item
+                class="grid grid-cols-1 items-center gap-5 border-b border-[var(--border-color-1)] py-6 sm:grid-cols-[40px_110px_1fr_120px_130px_130px] sm:gap-5 lg:gap-7">
+        
+                <!-- Remove -->
+                <button type="button" aria-label="Remove product"
+                    class="order-1 flex size-10 cursor-pointer items-center justify-center justify-self-center text-xl text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)] sm:order-none">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+        
+                <!-- Image -->
+                <div class="flex h-[110px] w-[100px] items-center justify-center bg-[var(--white-7)]">
+                    <img src="/src/assets/images/product1.png" alt="Pink Flower Tree" class="h-full w-full object-contain p-2">
+                </div>
+        
+                <!-- Product Name -->
+                <h3 class="font-[var(--ltn__heading-font)] text-base font-medium text-[var(--ltn__heading-color)] sm:text-lg">
+                    Brake Conversion Kit
+                </h3>
+        
+                <!-- Price -->
+                <p data-unit-price="149"
+                    class="font-[var(--ltn__body-font)] text-base text-[var(--ltn__heading-color)] sm:text-center">
+                    $149.00
+                </p>
+        
+                <!-- Quantity -->
+                <div class="flex h-12 w-fit items-center border border-[var(--border-color-8)]">
+        
+                    <button type="button" data-action="decrease-quantity" aria-label="Decrease quantity"
+                        class="flex h-full cursor-pointer items-center justify-center px-4 text-lg text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+        
+                    <span data-quantity-value class="min-w-10 px-2 text-center text-base text-[var(--ltn__heading-color)]">
+                        02
+                    </span>
+        
+                    <button type="button" data-action="increase-quantity" aria-label="Increase quantity"
+                        class="flex h-full cursor-pointer items-center justify-center px-4 text-lg text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+        
+                </div>
+        
+                <!-- Total -->
+                <p data-product-total
+                    class="font-[var(--ltn__heading-font)] text-base font-bold text-[var(--ltn__heading-color)] sm:text-right">
+                    $298.00
+                </p>
+        
+            </div>
+        
+        
+            <!-- Product 2 -->
+            <div data-cart-item
+                class="grid grid-cols-1 items-center gap-5 border-b border-[var(--border-color-1)] py-6 sm:grid-cols-[40px_110px_1fr_120px_130px_130px] sm:gap-5 lg:gap-7">
+        
+                <!-- Remove -->
+                <button type="button" aria-label="Remove product"
+                    class="order-1 flex size-10 cursor-pointer items-center justify-center justify-self-center text-xl text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)] sm:order-none">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+        
+                <!-- Image -->
+                <div class="flex h-[110px] w-[100px] items-center justify-center bg-[var(--white-7)]">
+                    <img src="/src/assets/images/product2.png" alt="Orange Rose" class="h-full w-full object-contain p-2">
+                </div>
+        
+                <!-- Product Name -->
+                <h3 class="font-[var(--ltn__heading-font)] text-base font-medium text-[var(--ltn__heading-color)] sm:text-lg">
+                    OE Replica Wheels
+                </h3>
+        
+                <!-- Price -->
+                <p data-unit-price="85"
+                    class="font-[var(--ltn__body-font)] text-base text-[var(--ltn__heading-color)] sm:text-center">
+                    $85.00
+                </p>
+        
+                <!-- Quantity -->
+                <div class="flex h-12 w-fit items-center border border-[var(--border-color-8)]">
+        
+                    <button type="button" data-action="decrease-quantity" aria-label="Decrease quantity"
+                        class="flex h-full cursor-pointer items-center justify-center px-4 text-lg text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+        
+                    <span data-quantity-value class="min-w-10 px-2 text-center text-base text-[var(--ltn__heading-color)]">
+                        02
+                    </span>
+        
+                    <button type="button" data-action="increase-quantity" aria-label="Increase quantity"
+                        class="flex h-full cursor-pointer items-center justify-center px-4 text-lg text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+        
+                </div>
+        
+                <!-- Total -->
+                <p data-product-total
+                    class="font-[var(--ltn__heading-font)] text-base font-bold text-[var(--ltn__heading-color)] sm:text-right">
+                    $170.00
+                </p>
+        
+            </div>
+        
+        
+            <!-- Product 3 -->
+            <div data-cart-item
+                class="grid grid-cols-1 items-center gap-5 border-b border-[var(--border-color-1)] py-6 sm:grid-cols-[40px_110px_1fr_120px_130px_130px] sm:gap-5 lg:gap-7">
+        
+                <!-- Remove -->
+                <button type="button" aria-label="Remove product"
+                    class="order-1 flex size-10 cursor-pointer items-center justify-center justify-self-center text-xl text-[var(--ltn__body-color)] transition-colors hover:text-[var(--ltn__secondary-color)] sm:order-none">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+        
+                <!-- Image -->
+                <div class="flex h-[110px] w-[100px] items-center justify-center bg-[var(--white-7)]">
+                    <img src="/src/assets/images/product3.png" alt="Purple Flower Bouquet"
+                        class="h-full w-full object-contain p-2">
+                </div>
+        
+                <!-- Product Name -->
+                <h3 class="font-[var(--ltn__heading-font)] text-base font-medium text-[var(--ltn__heading-color)] sm:text-lg">
+                    Wheel Bearing Retainer
+                </h3>
+        
+                <!-- Price -->
+                <p data-unit-price="75"
+                    class="font-[var(--ltn__body-font)] text-base text-[var(--ltn__heading-color)] sm:text-center">
+                    $75.00
+                </p>
+        
+                <!-- Quantity -->
+                <div class="flex h-12 w-fit items-center border border-[var(--border-color-8)]">
+        
+                    <button type="button" data-action="decrease-quantity" aria-label="Decrease quantity"
+                        class="flex h-full cursor-pointer items-center justify-center px-4 text-lg text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+        
+                    <span data-quantity-value class="min-w-10 px-2 text-center text-base text-[var(--ltn__heading-color)]">
+                        02
+                    </span>
+        
+                    <button type="button" data-action="increase-quantity" aria-label="Increase quantity"
+                        class="flex h-full cursor-pointer items-center justify-center px-4 text-lg text-[var(--ltn__primary-color)] transition hover:text-[var(--ltn__secondary-color)]">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+        
+                </div>
+        
+                <!-- Total -->
+                <p data-product-total
+                    class="font-[var(--ltn__heading-font)] text-base font-bold text-[var(--ltn__heading-color)] sm:text-right">
+                    $150.00
+                </p>
+        
+            </div>
+        
+        </div>
+
+
+    
+    
+        <!-- Coupon and Update Cart -->
+        <div
+            class="flex flex-col gap-4 border-b-2 border-[var(--border-color-1)] py-4 sm:flex-row sm:items-center sm:justify-between">
+    
+            <!-- Coupon -->
+            <div class="flex flex-col gap-2 sm:flex-row">
+    
+                <input type="text" placeholder="Coupon code"
+                    class="h-10 w-full bg-[var(--white-7)] px-4 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)] outline-none placeholder:text-[var(--ltn__body-color)] focus:ring-1 focus:ring-[var(--ltn__secondary-color)] sm:w-[210px]">
+    
+                <button type="button"
+                    class="h-10 cursor-pointer bg-[var(--ltn__primary-color)] px-8 font-[var(--ltn__heading-font)] text-sm font-medium text-white transition hover:bg-[var(--ltn__secondary-color)]">
+                    Apply Coupon
+                </button>
+    
+            </div>
+    
+            <!-- Update Cart -->
+            <button type="button"
+                class="h-10 cursor-pointer border border-[var(--ltn__primary-color)] px-8 font-[var(--ltn__body-font)] text-sm text-[var(--ltn__primary-color)] transition hover:border-[var(--ltn__secondary-color)] hover:bg-[var(--ltn__secondary-color)] hover:text-white">
+                Update Cart
+            </button>
+    
+        </div>
+    
+    
+        <!-- =========== CART TOTALS ============ -->
+
+        <div class="mt-10 flex justify-end">
+        
+            <div class="w-full sm:max-w-[375px]">
+        
+                <h2 class="mb-4 font-[var(--ltn__heading-font)] text-lg font-medium text-[var(--ltn__heading-color)]">
+                    Cart Totals
+                </h2>
+        
+                <!-- Subtotal -->
+                <div class="flex items-center justify-between border-b border-[var(--border-color-1)] py-3">
+        
+                    <span class="font-[var(--ltn__paragraph-font)] text-sm text-[var(--ltn__primary-color)]">
+                        Cart Subtotal
+                    </span>
+        
+                    <span data-cart-subtotal class="font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)]">
+                        $618.00
+                    </span>
+        
+                </div>
+        
+                <!-- Shipping -->
+                <div class="flex items-center justify-between border-b border-[var(--border-color-1)] py-3">
+        
+                    <span class="font-[var(--ltn__paragraph-font)] text-sm text-[var(--ltn__primary-color)]">
+                        Shipping and Handling
+                    </span>
+        
+                    <span data-cart-shipping class="font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)]">
+                        $15.00
+                    </span>
+        
+                </div>
+        
+                <!-- VAT -->
+                <div class="flex items-center justify-between border-b border-[var(--border-color-1)] py-3">
+        
+                    <span class="font-[var(--ltn__paragraph-font)] text-sm text-[var(--ltn__primary-color)]">
+                        Vat
+                    </span>
+        
+                    <span data-cart-vat class="font-[var(--ltn__body-font)] text-sm text-[var(--ltn__heading-color)]">
+                        $00.00
+                    </span>
+        
+                </div>
+        
+                <!-- Order Total -->
+                <div class="flex items-center justify-between py-3">
+        
+                    <span class="font-[var(--ltn__heading-font)] text-sm font-bold text-[var(--ltn__heading-color)]">
+                        Order Total
+                    </span>
+        
+                    <span data-cart-order-total
+                        class="font-[var(--ltn__heading-font)] text-sm font-bold text-[var(--ltn__heading-color)]">
+                        $633.00
+                    </span>
+        
+                </div>
+        
+                <!-- Checkout -->
+                <button type="button"
+                    class="h-11 w-full cursor-pointer bg-[var(--ltn__secondary-color)] font-[var(--ltn__heading-font)] text-sm font-semibold text-white transition duration-300 hover:bg-[var(--ltn__primary-color-2)]">
+                   <a href="checkout.html"> Proceed to checkout</a> 
+                </button>
+        
+            </div>
+        
+        </div>
+
+   
+    </section>
+    
+
+    <div id="brand"></div>
+    
+    <!-- ====== Footer ====== -->
+    <div id="footer"></div>
+
+    <!-- ====== Back To Top Button ====== -->
+    <div id="backToTop"></div>
+
+    <!-- Shop JavaScript -->
+    <script type="module" src="/src/js/cart.js"></script>
+</body>
+</html>

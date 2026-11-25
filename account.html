@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Page</title>
+
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-white">
+
+    <!-- Navbar -->
+    <div id="navbar"></div>
+
+    <!-- Page Title -->
+    <section class="bg-[var(--white-13)] py-12 sm:py-16">
+    
+        <div class="container-custom text-center">
+    
+            <h1 class="font-[var(--ltn__heading-font)] text-3xl font-semibold text-[var(--ltn__heading-color)] sm:text-4xl">
+                My Account
+            </h1>
+    
+            <div
+                class="mt-[5px] flex items-center justify-center gap-2 font-[var(--ltn__body-font)] text-[14px] font-medium text-[var(--ltn__paragraph-color)]">
+    
+                <a href="/"
+                    class="relative inline-block transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                    Home
+                </a>
+    
+                <span class="text-[var(--ltn__paragraph-color)]">&gt;</span>
+    
+                <span class="inline-block font-medium text-[var(--ltn__paragraph-color)]">
+                    My Account
+                </span>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+
+    <!-- Account Section -->
+    <section class="container-custom py-12 sm:py-16 lg:py-24">
+
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(260px,0.85fr)_2fr] lg:gap-12">
+
+            <!-- Sidebar -->
+            <aside>
+                <div class="overflow-hidden border border-[var(--border-color-1)]">
+
+                    <button type="button" data-tab="dashboard"
+                        class="account-tab active flex w-full items-center justify-between border-b border-[var(--border-color-1)] bg-[var(--ltn__primary-color-2)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-white transition">
+                        <span>Dashboard</span>
+                        <i class="fa-solid fa-house"></i>
+                    </button>
+
+                    <button type="button" data-tab="orders"
+                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        <span>Orders</span>
+                        <i class="fa-solid fa-file-lines"></i>
+                    </button>
+
+                    <button type="button" data-tab="downloads"
+                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        <span>Downloads</span>
+                        <i class="fa-solid fa-download"></i>
+                    </button>
+
+                    <button type="button" data-tab="address"
+                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        <span>Address</span>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </button>
+
+                    <button type="button" data-tab="account-details"
+                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        <span>Account Details</span>
+                        <i class="fa-solid fa-user"></i>
+                    </button>
+
+                    <button type="button" data-tab="logout"
+                        class="account-tab flex w-full items-center justify-between px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        <span>Logout</span>
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                    </button>
+
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="min-w-0 font-[var(--ltn__paragraph-font)] text-[var(--ltn__body-color)]">
+
+                <!-- Dashboard -->
+                <div id="dashboard" class="account-panel">
+
+                    <div class="bg-[var(--section-bg-1)] px-5 py-7 sm:px-6">
+                        <p class="text-base sm:text-lg">
+                            Hello <span class="font-medium text-[var(--ltn__heading-color)]">UserName</span>
+                            (not UserName?
+                            <button type="button" data-tab="logout"
+                                class="text-[var(--ltn__secondary-color)] transition hover:underline">
+                                Log out
+                            </button>)
+                        </p>
+                    </div>
+
+                    <div class="mt-7 bg-[var(--section-bg-1)] px-5 py-7 sm:px-6">
+                        <p class="text-base leading-8 sm:text-lg">
+                            From your account dashboard you can view your recent
+                            <button type="button" data-tab="orders"
+                                class="text-[var(--ltn__secondary-color)] hover:underline">orders</button>,
+                            manage your
+                            <button type="button" data-tab="address"
+                                class="text-[var(--ltn__secondary-color)] hover:underline">shipping and billing
+                                addresses</button>,
+                            and edit your password and
+                            <button type="button" data-tab="account-details"
+                                class="text-[var(--ltn__secondary-color)] hover:underline">account details</button>.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Orders -->
+                <div id="orders" class="account-panel hidden">
+
+                    <h2 class="mb-6 text-xl font-semibold text-[var(--ltn__heading-color)]">
+                        My Orders
+                    </h2>
+
+                    <div class="overflow-x-auto border border-[var(--border-color-1)]">
+                        <table class="w-full min-w-[600px] text-left text-sm">
+                            <thead class="bg-[var(--section-bg-1)] text-[var(--ltn__heading-color)]">
+                                <tr>
+                                    <th class="px-4 py-4 font-semibold">Order</th>
+                                    <th class="px-4 py-4 font-semibold">Date</th>
+                                    <th class="px-4 py-4 font-semibold">Status</th>
+                                    <th class="px-4 py-4 font-semibold">Total</th>
+                                    <th class="px-4 py-4 font-semibold">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t border-[var(--border-color-1)]">
+                                    <td class="px-4 py-5">#1025</td>
+                                    <td class="px-4 py-5">18 Nov 2026</td>
+                                    <td class="px-4 py-5 text-green-600">Completed</td>
+                                    <td class="px-4 py-5">$49.00</td>
+                                    <td class="px-4 py-5">
+                                        <button type="button" data-order="1025"
+                                            class="text-[var(--ltn__secondary-color)] hover:underline">
+                                            View
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="border-t border-[var(--border-color-1)]">
+                                    <td class="px-4 py-5">#1024</td>
+                                    <td class="px-4 py-5">12 Nov 2026</td>
+                                    <td class="px-4 py-5 text-orange-500">Processing</td>
+                                    <td class="px-4 py-5">$85.00</td>
+                                    <td class="px-4 py-5">
+                                        <button type="button" data-order="1024"
+                                            class="text-[var(--ltn__secondary-color)] hover:underline">
+                                            View
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p id="orderMessage" class="mt-4 text-sm text-[var(--ltn__secondary-color)]"></p>
+
+                </div>
+
+                <!-- Downloads -->
+                <div id="downloads" class="account-panel hidden">
+
+                    <h2 class="mb-6 text-xl font-semibold text-[var(--ltn__heading-color)]">
+                        My Downloads
+                    </h2>
+
+                    <div class="border border-[var(--border-color-1)]">
+                        <div
+                            class="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--border-color-1)] p-5">
+                            <div>
+                                <h3 class="font-medium text-[var(--ltn__heading-color)]">Flower Care Guide</h3>
+                                <p class="mt-1 text-sm">PDF document</p>
+                            </div>
+                            <a href="#" data-download
+                                class="bg-[var(--ltn__secondary-color)] px-5 py-3 text-sm text-white transition hover:bg-[var(--ltn__primary-color)]">
+                                Download
+                            </a>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-between gap-4 p-5">
+                            <div>
+                                <h3 class="font-medium text-[var(--ltn__heading-color)]">Plant Care Guide</h3>
+                                <p class="mt-1 text-sm">PDF document</p>
+                            </div>
+                            <a href="#" data-download
+                                class="bg-[var(--ltn__secondary-color)] px-5 py-3 text-sm text-white transition hover:bg-[var(--ltn__primary-color)]">
+                                Download
+                            </a>
+                        </div>
+                    </div>
+
+                    <p id="downloadMessage" class="mt-4 text-sm text-[var(--ltn__secondary-color)]"></p>
+
+                </div>
+
+                <!-- Address -->
+                <div id="address" class="account-panel hidden">
+
+                    <h2 class="mb-6 text-xl font-semibold text-[var(--ltn__heading-color)]">
+                        My Addresses
+                    </h2>
+
+                    <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+
+                        <div class="border border-[var(--border-color-1)] p-5">
+                            <div class="mb-4 flex items-center justify-between">
+                                <h3 class="font-semibold text-[var(--ltn__heading-color)]">Billing Address</h3>
+                                <i class="fa-solid fa-file-invoice text-[var(--ltn__secondary-color)]"></i>
+                            </div>
+                            <p id="billingAddress" class="text-sm leading-7">
+                                User Name<br>
+                                123 Flower Street<br>
+                                Kolkata, West Bengal<br>
+                                India - 700001
+                            </p>
+                            <button type="button" data-edit-address="billing"
+                                class="mt-5 text-sm text-[var(--ltn__secondary-color)] hover:underline">
+                                Edit Billing Address
+                            </button>
+                        </div>
+
+                        <div class="border border-[var(--border-color-1)] p-5">
+                            <div class="mb-4 flex items-center justify-between">
+                                <h3 class="font-semibold text-[var(--ltn__heading-color)]">Shipping Address</h3>
+                                <i class="fa-solid fa-truck text-[var(--ltn__secondary-color)]"></i>
+                            </div>
+                            <p id="shippingAddress" class="text-sm leading-7">
+                                User Name<br>
+                                123 Flower Street<br>
+                                Kolkata, West Bengal<br>
+                                India - 700001
+                            </p>
+                            <button type="button" data-edit-address="shipping"
+                                class="mt-5 text-sm text-[var(--ltn__secondary-color)] hover:underline">
+                                Edit Shipping Address
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <form id="addressForm" class="mt-6 hidden border border-[var(--border-color-1)] p-5">
+                        <h3 id="addressFormTitle" class="mb-4 font-semibold text-[var(--ltn__heading-color)]">
+                            Edit Address
+                        </h3>
+
+                        <input type="hidden" id="addressType">
+
+                        <label class="mb-2 block text-sm">Full Address</label>
+                        <textarea id="addressInput" rows="4" required
+                            class="w-full border border-[var(--border-color-1)] p-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]"></textarea>
+
+                        <div class="mt-4 flex gap-3">
+                            <button type="submit"
+                                class="bg-[var(--ltn__secondary-color)] px-5 py-3 text-sm text-white hover:bg-[var(--ltn__primary-color)]">
+                                Save Address
+                            </button>
+                            <button type="button" id="cancelAddress"
+                                class="border border-[var(--border-color-1)] px-5 py-3 text-sm hover:text-[var(--ltn__secondary-color)]">
+                                Cancel
+                            </button>
+                        </div>
+                    </form>
+
+                </div>
+
+                <!-- Account Details -->
+                <div id="account-details" class="account-panel hidden">
+
+                    <h2 class="mb-6 text-xl font-semibold text-[var(--ltn__heading-color)]">
+                        Account Details
+                    </h2>
+
+                    <form id="accountForm" class="space-y-5">
+
+                        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                            <div>
+                                <label for="firstName" class="mb-2 block text-sm">First Name</label>
+                                <input id="firstName" type="text" value="User"
+                                    class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                            </div>
+
+                            <div>
+                                <label for="lastName" class="mb-2 block text-sm">Last Name</label>
+                                <input id="lastName" type="text" value="Name"
+                                    class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="displayName" class="mb-2 block text-sm">Display Name</label>
+                            <input id="displayName" type="text" value="UserName"
+                                class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                        </div>
+
+                        <div>
+                            <label for="email" class="mb-2 block text-sm">Email Address</label>
+                            <input id="email" type="email" value="user@example.com"
+                                class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                        </div>
+
+                        <div class="border-t border-[var(--border-color-1)] pt-5">
+                            <h3 class="mb-4 font-semibold text-[var(--ltn__heading-color)]">
+                                Password Change
+                            </h3>
+
+                            <div class="space-y-4">
+                                <div>
+                                    <label for="currentPassword" class="mb-2 block text-sm">Current Password</label>
+                                    <input id="currentPassword" type="password"
+                                        class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                                </div>
+
+                                <div>
+                                    <label for="newPassword" class="mb-2 block text-sm">New Password</label>
+                                    <input id="newPassword" type="password"
+                                        class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                                </div>
+
+                                <div>
+                                    <label for="confirmPassword" class="mb-2 block text-sm">Confirm New Password</label>
+                                    <input id="confirmPassword" type="password"
+                                        class="w-full border border-[var(--border-color-1)] px-4 py-3 text-sm outline-none focus:border-[var(--ltn__secondary-color)]">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                            class="bg-[var(--ltn__secondary-color)] px-7 py-3 text-sm font-medium text-white transition hover:bg-[var(--ltn__primary-color)]">
+                            Save Changes
+                        </button>
+
+                        <p id="accountMessage" class="text-sm text-[var(--ltn__secondary-color)]"></p>
+
+                    </form>
+
+                </div>
+
+                <!-- Logout -->
+                <div id="logout" class="account-panel hidden">
+
+                    <div class="border border-[var(--border-color-1)] bg-[var(--section-bg-1)] p-6 sm:p-8">
+                        <div
+                            class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-white text-2xl text-[var(--ltn__secondary-color)]">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                        </div>
+
+                        <h2 class="text-xl font-semibold text-[var(--ltn__heading-color)]">
+                            Are you sure you want to log out?
+                        </h2>
+
+                        <p class="mt-3 text-sm leading-7">
+                            You can return to your account whenever you want.
+                        </p>
+
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <a href="/"
+                                class="bg-[var(--ltn__secondary-color)] px-6 py-3 text-sm text-white transition hover:bg-[var(--ltn__primary-color)]">
+                                Yes, Log Out
+                            </a>
+
+                            <button type="button" data-tab="dashboard"
+                                class="border border-[var(--border-color-1)] bg-white px-6 py-3 text-sm transition hover:text-[var(--ltn__secondary-color)]">
+                                Cancel
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </section>
+
+    <!-- ====== Footer ====== -->
+    <div id="footer"></div>
+
+    <!-- ====== Back To Top Button ====== -->
+    <div id="backToTop"></div>
+
+    <script type="module" src="/src/js/account.js"></script>
+
+</body>
+
+</html>
