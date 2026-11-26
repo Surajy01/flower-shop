@@ -57,12 +57,12 @@
             <!-- Section Heading -->
             <div class="mb-14 text-center sm:mb-16">
 
-                <h2
-                    class="font-[var(--ltn__heading-font)] text-3xl font-medium leading-tight text-[var(--ltn__heading-color)] sm:text-[34px]">
+                <h1
+                    class="font-[var(--ltn__heading-font)] text-3xl font-semibold leading-tight text-[var(--ltn__heading-color)] sm:text-[34px]">
                     Register
                     <br />
                     Your Account
-                </h2>
+                </h1>
 
                 <p
                     class="mt-5 font-[var(--ltn__paragraph-font)] text-sm leading-7 text-[var(--ltn__paragraph-color)] sm:text-base">
@@ -141,21 +141,49 @@
                     </div>
             
                     <!-- Register Button -->
-                    <div class="pt-2 text-center">
+                    <div class="pt-4">
+                    
                         <button type="submit"
-                            class="min-w-[160px] bg-[var(--ltn__secondary-color)] px-10 py-4 font-[var(--ltn__heading-font)] text-sm font-semibold uppercase text-white transition-colors duration-300 hover:bg-[var(--ltn__primary-color-2)]">
-                            Register
+                            class="flex h-14 w-full max-w-[250px] cursor-pointer items-center justify-center bg-[var(--ltn__secondary-color)] px-6 font-[var(--ltn__heading-font)] text-lg font-semibold uppercase text-white transition-colors duration-300 hover:bg-[var(--ltn__primary-color-2)]">
+                            Create Account
                         </button>
+                    
                     </div>
             
                 </form>
             
+                <!-- Terms and Privacy Text -->
+                <div class="text-center">
+                
+                    <p class="font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__heading-color)] sm:text-lg">
+                        By creating an account, you agree to our:
+                    </p>
+                
+                    <div
+                        class="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 font-[var(--ltn__paragraph-font)] text-sm text-[var(--ltn__heading-color)] sm:text-base">
+                
+                        <a href="./terms.html" class="transition-colors hover:text-[var(--ltn__secondary-color)]">
+                            TERMS OF CONDITIONS
+                        </a>
+                
+                        <span class="hidden sm:inline">|</span>
+                
+                        <a href="./privacy-policy.html" class="transition-colors hover:text-[var(--ltn__secondary-color)]">
+                            PRIVACY POLICY
+                        </a>
+                
+                    </div>
+                
+                </div>
+                
                 <!-- Login Link -->
-                <p class="mt-7 text-center text-lg">
-                    
-                    <a href="./login.html" class=" font-[var(--ltn__paragraph-font)]  text-[var(--ltn__body-color)] hover:text-[var(--ltn__secondary-color)]">
-                    Already have an account?                    
+                <p
+                    class="pt-10 text-center font-[var(--ltn__paragraph-font)] text-base uppercase text-[var(--ltn__body-color)] sm:pt-12 sm:text-lg">
+                
+                    <a href="./login.html" class="transition-colors duration-300 hover:text-[var(--ltn__secondary-color)]">
+                        Already have an account?
                     </a>
+                
                 </p>
             
             </div>

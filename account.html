@@ -60,37 +60,37 @@
                 <div class="overflow-hidden border border-[var(--border-color-1)]">
 
                     <button type="button" data-tab="dashboard"
-                        class="account-tab active flex w-full items-center justify-between border-b border-[var(--border-color-1)] bg-[var(--ltn__primary-color-2)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-white transition">
+                        class="account-tab cursor-pointer active flex w-full items-center justify-between border-b border-[var(--border-color-1)] bg-[var(--ltn__primary-color-2)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-white transition">
                         <span>Dashboard</span>
                         <i class="fa-solid fa-house"></i>
                     </button>
 
                     <button type="button" data-tab="orders"
-                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        class="account-tab cursor-pointer flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
                         <span>Orders</span>
                         <i class="fa-solid fa-file-lines"></i>
                     </button>
 
                     <button type="button" data-tab="downloads"
-                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        class="account-tab cursor-pointer flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
                         <span>Downloads</span>
                         <i class="fa-solid fa-download"></i>
                     </button>
 
                     <button type="button" data-tab="address"
-                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        class="account-tab cursor-pointer flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
                         <span>Address</span>
                         <i class="fa-solid fa-location-dot"></i>
                     </button>
 
                     <button type="button" data-tab="account-details"
-                        class="account-tab flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        class="account-tab cursor-pointer flex w-full items-center justify-between border-b border-[var(--border-color-1)] px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
                         <span>Account Details</span>
                         <i class="fa-solid fa-user"></i>
                     </button>
 
                     <button type="button" data-tab="logout"
-                        class="account-tab flex w-full items-center justify-between px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
+                        class="account-tab cursor-pointer flex w-full items-center justify-between px-5 py-5 text-left font-[var(--ltn__paragraph-font)] text-base text-[var(--ltn__primary-color)] transition hover:bg-[var(--section-bg-1)] hover:text-[var(--ltn__secondary-color)]">
                         <span>Logout</span>
                         <i class="fa-solid fa-right-from-bracket"></i>
                     </button>
@@ -158,7 +158,7 @@
                                     <td class="px-4 py-5">$49.00</td>
                                     <td class="px-4 py-5">
                                         <button type="button" data-order="1025"
-                                            class="text-[var(--ltn__secondary-color)] hover:underline">
+                                            class="text-[var(--ltn__secondary-color)] cursor-pointer hover:underline">
                                             View
                                         </button>
                                     </td>
@@ -170,7 +170,7 @@
                                     <td class="px-4 py-5">$85.00</td>
                                     <td class="px-4 py-5">
                                         <button type="button" data-order="1024"
-                                            class="text-[var(--ltn__secondary-color)] hover:underline">
+                                            class="text-[var(--ltn__secondary-color)] cursor-pointer hover:underline">
                                             View
                                         </button>
                                     </td>
@@ -379,15 +379,15 @@
                         </p>
 
                         <div class="mt-6 flex flex-wrap gap-3">
-                            <a href="/"
+                            <a href="/login.html"
                                 class="bg-[var(--ltn__secondary-color)] px-6 py-3 text-sm text-white transition hover:bg-[var(--ltn__primary-color)]">
                                 Yes, Log Out
                             </a>
 
-                            <button type="button" data-tab="dashboard"
+                            <!-- <button type="button" data-tab="dashboard"
                                 class="border border-[var(--border-color-1)] bg-white px-6 py-3 text-sm transition hover:text-[var(--ltn__secondary-color)]">
                                 Cancel
-                            </button>
+                            </button> -->
                         </div>
                     </div>
 
