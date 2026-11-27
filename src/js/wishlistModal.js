@@ -18,7 +18,7 @@ async function loadWishlistSuccessModal() {
 
         if (document.getElementById("wishlistSuccessModal")) return;
 
-        const response = await fetch("/src/components/wishlistModal.html");
+        const response = await fetch("/components/wishlistModal.html");
 
         if (!response.ok) {
             throw new Error("Wishlist component not found");

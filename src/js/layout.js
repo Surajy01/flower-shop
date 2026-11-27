@@ -201,21 +201,21 @@ export async function loadLayout() {
 
         loadComponent(
             "#navbar",
-            "/src/components/navbar.html"
+            "/components/navbar.html"
         ),
 
         loadComponent(
             "#footer",
-            "/src/components/footer.html"
+            "/components/footer.html"
         ),
 
         loadComponent(
             "#brand",
-            "/src/components/brand.html"
+            "/components/brand.html"
         ),
         loadComponent(
             "#backToTop",
-            "/src/components/backToTopButton.html"
+            "/components/backToTopButton.html"
         )
 
     ]);

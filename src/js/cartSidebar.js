@@ -4,7 +4,7 @@ export async function initializeCartSidebar() {
     if (document.getElementById("cartSidebar")) return;
 
     try {
-        const response = await fetch("/src/components/cartSidebar.html");
+        const response = await fetch("/components/cartSidebar.html");
 
         if (!response.ok) {
             throw new Error("Cart sidebar could not be loaded");

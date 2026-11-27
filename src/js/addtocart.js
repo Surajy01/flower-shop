@@ -6,7 +6,7 @@ async function loadCartSuccessModal() {
 
         if (document.getElementById("cartSuccessModal")) return;
 
-        const response = await fetch("/src/components/addtocart.html");
+        const response = await fetch("/components/addtocart.html");
 
         if (!response.ok) {
             throw new Error("Add to Cart component not found");

@@ -7,7 +7,7 @@ async function loadProductModal() {
     try {
         if (document.getElementById("productModal")) return;
 
-        const response = await fetch("/src/components/productModal.html");
+        const response = await fetch("/components/productModal.html");
 
         if (!response.ok) {
             throw new Error("Product modal not found");
