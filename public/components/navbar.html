@@ -79,40 +79,38 @@
         </div>
 
         <!-- Cart + Hamburger -->
-        <div class="flex items-center justify-center min-[768px]:justify-end">
+        <div class="flex items-center justify-center gap-6 min-[768px]:justify-end">
 
             <!-- Cart -->
-            <a href="cart.html" class="flex items-center gap-6 pt-2 min-[768px]:pt-0">
-
-                <div class="relative">
-                    <svg class="h-6 w-6 text-[var(--ltn__primary-color)]" fill="none" stroke="currentColor"
-                        viewBox="0 0 24 24">
-                        <path stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
-                            d="M5 8h14l1 13H4L5 8z" />
-                        <path stroke-width="1.5" stroke-linecap="round" d="M9 9V6a3 3 0 016 0v3" />
-                    </svg>
-
-                    <span
-                        class="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[var(--ltn__secondary-color)] font-[var(--ltn__body-font)] text-[11px] text-white">
-                        2
-                    </span>
-                </div>
-
-                <div class="space-y-0.5 pr-4 font-[var(--ltn__body-font)]">
-                    <p class="text-xs uppercase leading-tight text-[var(--ltn__body-color)]">Your Cart</p>
-                    <p class="text-xs leading-tight text-[var(--ltn__secondary-color)]">$89.25</p>
-                </div>
-
-            </a>
+            <button type="button" data-cart-toggle class="flex cursor-pointer shrink-0 items-center gap-6 text-left">
+        
+            <div class="relative">
+                <i class="fa-solid fa-bag-shopping text-2xl text-[var(--ltn__primary-color)]"></i>
+        
+                <span
+                    class="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[var(--ltn__secondary-color)] font-[var(--ltn__body-font)] text-[11px] text-white">
+                    2
+                </span>
+            </div>
+        
+            <div class="space-y-1 font-[var(--ltn__body-font)]">
+                <p class="text-sm uppercase leading-tight text-[var(--ltn__body-color)]">
+                    Your Cart
+                </p>
+        
+                <p class="text-sm leading-tight text-[var(--ltn__secondary-color)]">
+                    $89.25
+                </p>
+            </div>
+        
+        </button>
 
             <!-- Hamburger -->
             <button id="menu-open" type="button" aria-label="Open navigation menu" aria-controls="mobile-sidebar"
-                aria-expanded="false" class="flex cursor-pointer flex-col gap-[4px]">
-
-                <span class="h-[2px] w-6 bg-[var(--ltn__heading-color)]"></span>
-                <span class="h-[2px] w-6 bg-[var(--ltn__heading-color)]"></span>
-                <span class="h-[2px] w-6 bg-[var(--ltn__heading-color)]"></span>
-
+                aria-expanded="false" class="flex cursor-pointer items-center justify-center text-[var(--ltn__heading-color)]">
+            
+                <i class="fa-solid fa-bars text-2xl"></i>
+            
             </button>
 
         </div>

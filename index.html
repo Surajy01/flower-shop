@@ -586,6 +586,40 @@
             15%
           </span>
 
+          <!-- Countdown Timer -->
+          <div data-countdown data-end-date="2026-12-31T23:59:59" class="absolute right-0 top-1/2 flex -translate-y-1/2 flex-col
+              border-l border-[var(--border-color-1)]
+              bg-[var(--white)]/90 text-center
+              font-[var(--ltn__body-font)]
+              opacity-100 visible
+              transition-all duration-300
+              group-hover:opacity-0 group-hover:invisible">
+          
+            <!-- Days -->
+            <div class="border-b border-[var(--border-color-1)] px-1.5 py-1.5 sm:px-3 sm:py-2">
+              <p data-days class="text-sm font-medium text-[var(--ltn__heading-color)] sm:text-lg">00</p>
+              <span class="text-[9px] text-[var(--ltn__heading-color)] sm:text-xs">DAYS</span>
+            </div>
+          
+            <!-- Hours -->
+            <div class="border-b border-[var(--border-color-1)] px-1.5 py-1.5 sm:px-3 sm:py-2">
+              <p data-hours class="text-sm font-medium text-[var(--ltn__heading-color)] sm:text-lg">00</p>
+              <span class="text-[9px] text-[var(--ltn__heading-color)] sm:text-xs">HRS</span>
+            </div>
+          
+            <!-- Minutes -->
+            <div class="border-b border-[var(--border-color-1)] px-1.5 py-1.5 sm:px-3 sm:py-2">
+              <p data-minutes class="text-sm font-medium text-[var(--ltn__heading-color)] sm:text-lg">00</p>
+              <span class="text-[9px] text-[var(--ltn__heading-color)] sm:text-xs">MINS</span>
+            </div>
+          
+            <!-- Seconds -->
+            <div class="px-1.5 py-1.5 sm:px-3 sm:py-2">
+              <p data-seconds class="text-sm font-medium text-[var(--ltn__heading-color)] sm:text-lg">00</p>
+              <span class="text-[9px] text-[var(--ltn__heading-color)] sm:text-xs">SECS</span>
+            </div>
+          
+          </div>
           <!-- Product Actions -->
           <div
             class="absolute inset-x-0 bottom-0 flex translate-y-3 items-stretch bg-[var(--ltn__primary-color)] text-white transition-all duration-300 opacity-0 group-hover:translate-y-0 group-hover:opacity-100">

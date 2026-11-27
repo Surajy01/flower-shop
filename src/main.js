@@ -187,6 +187,57 @@ if (blogSwiperElement) {
 
 }
 
+function initializeCountdown() {
+    const countdowns = document.querySelectorAll("[data-countdown]");
+
+    countdowns.forEach((countdown) => {
+        const endDate = new Date(countdown.dataset.endDate).getTime();
+
+        const daysElement = countdown.querySelector("[data-days]");
+        const hoursElement = countdown.querySelector("[data-hours]");
+        const minutesElement = countdown.querySelector("[data-minutes]");
+        const secondsElement = countdown.querySelector("[data-seconds]");
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = endDate - now;
+
+            if (distance <= 0) {
+                daysElement.textContent = "00";
+                hoursElement.textContent = "00";
+                minutesElement.textContent = "00";
+                secondsElement.textContent = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+                (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            );
+            const minutes = Math.floor(
+                (distance % (1000 * 60 * 60)) / (1000 * 60)
+            );
+            const seconds = Math.floor(
+                (distance % (1000 * 60)) / 1000
+            );
+
+            daysElement.textContent = String(days).padStart(2, "0");
+            hoursElement.textContent = String(hours).padStart(2, "0");
+            minutesElement.textContent = String(minutes).padStart(2, "0");
+            secondsElement.textContent = String(seconds).padStart(2, "0");
+        }
+
+        updateCountdown();
+
+        const interval = setInterval(() => {
+            updateCountdown();
+
+            if (endDate <= new Date().getTime()) {
+                clearInterval(interval);
+            }
+        }, 1000);
+    });
+}
 
 const productImages = document.querySelectorAll(".product-image");
 
@@ -208,5 +259,6 @@ await initializeAddToCart();
 // Initialize Wishlist Success Modal
 initializeWishlistModal();
 
-
+// Countdown Timer
+initializeCountdown()
 

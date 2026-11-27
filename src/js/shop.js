@@ -235,21 +235,3 @@ productImages.forEach((image) => {
         window.location.href = "./product-details.html";
     });
 });
-
-// backToTop icon functionality
-
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", () => {
-    const atBottom =
-        window.innerHeight + window.scrollY >=
-        document.documentElement.scrollHeight - 10;
-
-    if (atBottom) {
-        backToTop.classList.remove("hidden");
-        backToTop.classList.add("flex");
-    } else {
-        backToTop.classList.add("hidden");
-        backToTop.classList.remove("flex");
-    }
-});
